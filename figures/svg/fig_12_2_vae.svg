@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1001.88pt" height="425.916pt" viewBox="0 0 1001.88 425.916" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-19T10:44:56.833165</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 425.916 
+L 1001.88 425.916 
+L 1001.88 0 
+L 0 0 
+z
+" style="fill: #fafaf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 24.30135 271.71255 
+L 85.10615 271.71255 
+Q 89.856525 271.71255 89.856525 265.7368 
+L 89.856525 189.2472 
+Q 89.856525 183.27145 85.10615 183.27145 
+L 24.30135 183.27145 
+Q 19.550975 183.27145 19.550975 189.2472 
+L 19.550975 265.7368 
+Q 19.550975 271.71255 24.30135 271.71255 
+z
+" clip-path="url(#p6558b7189b)" style="fill: #3f8eab; opacity: 0.92; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 119.30885 289.6398 
+L 199.11515 289.6398 
+Q 203.865525 289.6398 203.865525 283.66405 
+L 203.865525 171.31995 
+Q 203.865525 165.3442 199.11515 165.3442 
+L 119.30885 165.3442 
+Q 114.558475 165.3442 114.558475 171.31995 
+L 114.558475 283.66405 
+Q 114.558475 289.6398 119.30885 289.6398 
+z
+" clip-path="url(#p6558b7189b)" style="fill: #1e5c97; opacity: 0.92; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 268.470625 275.298 
+C 279.808953 275.298 290.684418 270.260858 298.701826 261.295947 
+C 306.719235 252.331035 311.224 240.170299 311.224 227.492 
+C 311.224 214.813701 306.719235 202.652965 298.701826 193.688053 
+C 290.684418 184.723142 279.808953 179.686 268.470625 179.686 
+C 257.132297 179.686 246.256832 184.723142 238.239424 193.688053 
+C 230.222015 202.652965 225.71725 214.813701 225.71725 227.492 
+C 225.71725 240.170299 230.222015 252.331035 238.239424 261.295947 
+C 246.256832 270.260858 257.132297 275.298 268.470625 275.298 
+z
+" clip-path="url(#p6558b7189b)" style="fill: #ede7f6; opacity: 0.9; stroke: #1f2933; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 356.8276 289.6398 
+L 436.6339 289.6398 
+Q 441.384275 289.6398 441.384275 283.66405 
+L 441.384275 171.31995 
+Q 441.384275 165.3442 436.6339 165.3442 
+L 356.8276 165.3442 
+Q 352.077225 165.3442 352.077225 171.31995 
+L 352.077225 283.66405 
+Q 352.077225 289.6398 356.8276 289.6398 
+z
+" clip-path="url(#p6558b7189b)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 470.8366 271.71255 
+L 541.14215 271.71255 
+Q 545.892525 271.71255 545.892525 265.7368 
+L 545.892525 189.2472 
+Q 545.892525 183.27145 541.14215 183.27145 
+L 470.8366 183.27145 
+Q 466.086225 183.27145 466.086225 189.2472 
+L 466.086225 265.7368 
+Q 466.086225 271.71255 470.8366 271.71255 
+z
+" clip-path="url(#p6558b7189b)" style="fill: #3f8eab; opacity: 0.92; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 89.95696 227.492 
+Q 102.20654 227.492 113.114478 227.492 
+" clip-path="url(#p6558b7189b)" style="fill: none; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 107.514478 224.692 
+L 113.114478 227.492 
+L 107.514478 230.292 
+z
+" clip-path="url(#p6558b7189b)" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 203.96596 227.492 
+Q 216.21554 227.492 227.123478 227.492 
+" clip-path="url(#p6558b7189b)" style="fill: none; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 221.523478 224.692 
+L 227.123478 227.492 
+L 221.523478 230.292 
+z
+" clip-path="url(#p6558b7189b)" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 313.225455 227.492 
+Q 332.599033 227.492 350.630971 227.492 
+" clip-path="url(#p6558b7189b)" style="fill: none; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 345.030971 224.692 
+L 350.630971 227.492 
+L 345.030971 230.292 
+z
+" clip-path="url(#p6558b7189b)" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 441.48471 227.492 
+Q 453.73429 227.492 464.642228 227.492 
+" clip-path="url(#p6558b7189b)" style="fill: none; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 459.042228 224.692 
+L 464.642228 227.492 
+L 459.042228 230.292 
+z
+" clip-path="url(#p6558b7189b)" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="54.70375" y="214.621625" transform="rotate(-0 54.70375 214.621625)">x</text>
+   </g>
+   <g id="text_2">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="54.70375" y="241.691" transform="rotate(-0 54.70375 241.691)">input</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="159.212" y="212.514594" transform="rotate(-0 159.212 212.514594)">Encoder</text>
+   </g>
+   <g id="text_4">
+    <!-- $q_\phi(z|x)$ -->
+    <g style="fill: #ffffff" transform="translate(142.412 238.755625)">
+     <text>
+      <tspan x="0" y="-0.359375" style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff">q</tspan>
+      <tspan x="15.140137" y="-0.359375" style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff">z</tspan>
+      <tspan x="23.758301" y="-0.359375" style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff">x</tspan>
+      <tspan x="6.347656" y="1.28125" style="font-style: oblique; font-size: 7px; font-family: 'DejaVu Sans'; fill: #ffffff">ϕ</tspan>
+      <tspan x="11.23877" y="-0.359375" style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff">(</tspan>
+      <tspan x="20.38916" y="-0.359375" style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff">|</tspan>
+      <tspan x="29.67627" y="-0.359375" style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff">)</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="159.212" y="268.862812" transform="rotate(-0 159.212 268.862812)">→ μ, σ</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="268.470625" y="212.772172" transform="rotate(-0 268.470625 212.772172)">z ~ N(μ,σ²)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #8a94a6" transform="translate(238.4475 237.246375)">(reparametrize:</text>
+    <text style="font-style: italic; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #8a94a6" transform="translate(238.48 246.231875)">z = μ + σ·ε)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="396.73075" y="212.514594" transform="rotate(-0 396.73075 212.514594)">Decoder</text>
+   </g>
+   <g id="text_9">
+    <!-- $p_\theta(x|z)$ -->
+    <g style="fill: #ffffff" transform="translate(380.08075 239.105625)">
+     <text>
+      <tspan x="0" y="-0.359375" style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff">p</tspan>
+      <tspan x="14.805176" y="-0.359375" style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff">x</tspan>
+      <tspan x="24.092285" y="-0.359375" style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff">z</tspan>
+      <tspan x="6.347656" y="1.28125" style="font-style: oblique; font-size: 7px; font-family: 'DejaVu Sans'; fill: #ffffff">θ</tspan>
+      <tspan x="10.903809" y="-0.359375" style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff">(</tspan>
+      <tspan x="20.723145" y="-0.359375" style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff">|</tspan>
+      <tspan x="29.341309" y="-0.359375" style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff">)</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="505.989375" y="214.621625" transform="rotate(-0 505.989375 214.621625)">x̂</text>
+   </g>
+   <g id="text_11">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="505.989375" y="241.691" transform="rotate(-0 505.989375 241.691)">reconstruction</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 58.045795 323.104 
+Q 280.347568 323.104 502.649342 323.104 
+" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #2f855a; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 61.845795 325.004 
+L 58.045795 323.104 
+L 61.845795 321.204 
+" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #2f855a; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 498.849342 321.204 
+L 502.649342 323.104 
+L 498.849342 325.004 
+" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #2f855a; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="font-style: italic; font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2f855a" x="277.971375" y="343.874687" transform="rotate(-0 277.971375 343.874687)">重建损失 -log p(x|z)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-style: italic; font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #b45309" transform="translate(231.073516 135.481859)">KL(q(z|x) ‖ p(z))</text>
+    <text style="font-style: italic; font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #b45309" transform="translate(228.893828 145.926359)">← 把 z 拉向 N(0, I)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="292.2225" y="54.171" transform="rotate(-0 292.2225 54.171)">(a) VAE 架构：z 是 'language of underlying factors'</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_12">
+    <path d="M 610.3068 265.7368 
+L 768.2907 265.7368 
+Q 772.36245 265.7368 772.36245 259.76105 
+L 772.36245 189.2472 
+Q 772.36245 183.27145 768.2907 183.27145 
+L 610.3068 183.27145 
+Q 606.23505 183.27145 606.23505 189.2472 
+L 606.23505 259.76105 
+Q 606.23505 265.7368 610.3068 265.7368 
+z
+" clip-path="url(#p2a2acfb3ba)" style="fill: #e6f4ea; stroke: #2f855a; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 813.8943 265.7368 
+L 971.8782 265.7368 
+Q 975.94995 265.7368 975.94995 259.76105 
+L 975.94995 189.2472 
+Q 975.94995 183.27145 971.8782 183.27145 
+L 813.8943 183.27145 
+Q 809.82255 183.27145 809.82255 189.2472 
+L 809.82255 259.76105 
+Q 809.82255 265.7368 813.8943 265.7368 
+z
+" clip-path="url(#p2a2acfb3ba)" style="fill: #fbe9e7; stroke: #b45309; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="791.0925" y="93.421" transform="rotate(-0 791.0925 93.421)">ELBO (Evidence Lower BOund)</text>
+   </g>
+   <g id="text_16">
+    <!-- $\log p(x) \geq \mathbb{E}_q[\log p(x|z)] - D_{KL}(q(z|x)\,\|\,p(z))$ -->
+    <g style="fill: #1f2933" transform="translate(667.0725 152.56725)">
+     <text>
+      <tspan x="0" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">l</tspan>
+      <tspan x="3.333984" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">o</tspan>
+      <tspan x="10.675781" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">g</tspan>
+      <tspan x="27.858437" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">(</tspan>
+      <tspan x="39.641641" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">)</tspan>
+      <tspan x="46.661172" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">≥</tspan>
+      <tspan x="72.496734" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">[</tspan>
+      <tspan x="77.178375" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">l</tspan>
+      <tspan x="80.512359" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">o</tspan>
+      <tspan x="87.854156" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">g</tspan>
+      <tspan x="105.036812" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">(</tspan>
+      <tspan x="116.820015" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">|</tspan>
+      <tspan x="127.161812" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">)</tspan>
+      <tspan x="131.843453" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">]</tspan>
+      <tspan x="138.862984" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">−</tspan>
+      <tspan x="171.012203" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">(</tspan>
+      <tspan x="183.311031" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">(</tspan>
+      <tspan x="194.291499" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">|</tspan>
+      <tspan x="205.436031" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">)</tspan>
+      <tspan x="212.065952" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">‖</tspan>
+      <tspan x="227.631421" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">(</tspan>
+      <tspan x="238.61189" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">)</tspan>
+      <tspan x="243.29353" y="-0.828125" style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">)</tspan>
+      <tspan x="20.24125" y="-0.828125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">p</tspan>
+      <tspan x="32.540078" y="-0.828125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">x</tspan>
+      <tspan x="97.419624" y="-0.828125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">p</tspan>
+      <tspan x="109.718453" y="-0.828125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">x</tspan>
+      <tspan x="120.862984" y="-0.828125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">z</tspan>
+      <tspan x="151.255562" y="-0.828125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">D</tspan>
+      <tspan x="175.693843" y="-0.828125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">q</tspan>
+      <tspan x="187.992671" y="-0.828125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">z</tspan>
+      <tspan x="198.334468" y="-0.828125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">x</tspan>
+      <tspan x="220.014234" y="-0.828125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">p</tspan>
+      <tspan x="232.313062" y="-0.828125" style="font-style: oblique; font-size: 12px; font-family: 'DejaVu Sans'; fill: #1f2933">z</tspan>
+      <tspan x="59.05375" y="-0.828125" style="font-style: italic; font-size: 12px; font-family: 'STIXNonUnicode'; fill: #1f2933"></tspan>
+      <tspan x="66.836578" y="1.140625" style="font-style: oblique; font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #1f2933">q</tspan>
+      <tspan x="160.495796" y="1.140625" style="font-style: oblique; font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #1f2933">K</tspan>
+      <tspan x="166.004195" y="1.140625" style="font-style: oblique; font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #1f2933">L</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2f855a" x="689.29875" y="212.524125" transform="rotate(-0 689.29875 212.524125)">重建项 (Reconstruction)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="689.29875" y="241.831469" transform="rotate(-0 689.29875 241.831469)">强制 decoder 还原 x</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b45309" x="892.88625" y="212.379594" transform="rotate(-0 892.88625 212.379594)">正则项 (KL)</text>
+   </g>
+   <g id="text_20">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="892.88625" y="242.039984" transform="rotate(-0 892.88625 242.039984)">强制 z 接近先验 N(0,I)</text>
+   </g>
+   <g id="text_21">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #8a94a6" transform="translate(730.708125 326.264437)">调 β (β-VAE) 控制两者权衡:</text>
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #8a94a6" transform="translate(660.352031 337.205062)">β↑ → disentangled 但样本糊;  β↓ → 样本清晰但 z 失去结构</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="791.0925" y="54.171" transform="rotate(-0 791.0925 54.171)">(b) ELBO = 重建项 − KL 正则</text>
+   </g>
+  </g>
+  <g id="text_23">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="500.94" y="17.364375" transform="rotate(-0 500.94 17.364375)">Fig 12.2 | VAE: 通过 ELBO 学习 'x 的低维潜空间'</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6558b7189b">
+   <rect x="7.2" y="60.171" width="570.045" height="358.545"/>
+  </clipPath>
+  <clipPath id="p2a2acfb3ba">
+   <rect x="587.505" y="60.171" width="407.175" height="358.545"/>
+  </clipPath>
+ </defs>
+</svg>

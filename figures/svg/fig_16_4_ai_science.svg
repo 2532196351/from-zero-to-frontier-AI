@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="605.88pt" height="605.88pt" viewBox="0 0 605.88 605.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-20T03:35:11.873104</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 605.88 
+L 605.88 605.88 
+L 605.88 0 
+L 0 0 
+z
+" style="fill: #fafaf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 232.55388 187.6014 
+L 373.32612 187.6014 
+Q 382.7898 187.6014 382.7898 178.13772 
+L 382.7898 96.51348 
+Q 382.7898 87.0498 373.32612 87.0498 
+L 232.55388 87.0498 
+Q 223.0902 87.0498 223.0902 96.51348 
+L 223.0902 178.13772 
+Q 223.0902 187.6014 232.55388 187.6014 
+z
+" clip-path="url(#p1bf8a8bff4)" style="fill: #1e5c97; opacity: 0.92; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 398.16828 353.2158 
+L 538.94052 353.2158 
+Q 548.4042 353.2158 548.4042 343.75212 
+L 548.4042 262.12788 
+Q 548.4042 252.6642 538.94052 252.6642 
+L 398.16828 252.6642 
+Q 388.7046 252.6642 388.7046 262.12788 
+L 388.7046 343.75212 
+Q 388.7046 353.2158 398.16828 353.2158 
+z
+" clip-path="url(#p1bf8a8bff4)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 232.55388 518.8302 
+L 373.32612 518.8302 
+Q 382.7898 518.8302 382.7898 509.36652 
+L 382.7898 427.74228 
+Q 382.7898 418.2786 373.32612 418.2786 
+L 232.55388 418.2786 
+Q 223.0902 418.2786 223.0902 427.74228 
+L 223.0902 509.36652 
+Q 223.0902 518.8302 232.55388 518.8302 
+z
+" clip-path="url(#p1bf8a8bff4)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 66.93948 353.2158 
+L 207.71172 353.2158 
+Q 217.1754 353.2158 217.1754 343.75212 
+L 217.1754 262.12788 
+Q 217.1754 252.6642 207.71172 252.6642 
+L 66.93948 252.6642 
+Q 57.4758 252.6642 57.4758 262.12788 
+L 57.4758 343.75212 
+Q 57.4758 353.2158 66.93948 353.2158 
+z
+" clip-path="url(#p1bf8a8bff4)" style="fill: #2f855a; opacity: 0.92; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 331.368112 146.909753 
+Q 422.698876 183.183392 458.435058 273.164324 
+" clip-path="url(#p1bf8a8bff4)" style="fill: none; opacity: 0.75; stroke: #1f2933; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 459.0468 266.035105 
+L 458.435058 273.164324 
+L 453.098728 268.397399 
+z
+" clip-path="url(#p1bf8a8bff4)" style="fill: #1f2933; opacity: 0.75; stroke: #1f2933; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 458.970247 331.368112 
+Q 422.696608 422.698876 332.715676 458.435058 
+" clip-path="url(#p1bf8a8bff4)" style="fill: none; opacity: 0.75; stroke: #1f2933; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 339.844895 459.0468 
+L 332.715676 458.435058 
+L 337.482601 453.098728 
+z
+" clip-path="url(#p1bf8a8bff4)" style="fill: #1f2933; opacity: 0.75; stroke: #1f2933; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 274.511888 458.970247 
+Q 183.181124 422.696608 147.444942 332.715676 
+" clip-path="url(#p1bf8a8bff4)" style="fill: none; opacity: 0.75; stroke: #1f2933; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 146.8332 339.844895 
+L 147.444942 332.715676 
+L 152.781272 337.482601 
+z
+" clip-path="url(#p1bf8a8bff4)" style="fill: #1f2933; opacity: 0.75; stroke: #1f2933; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 146.909753 274.511888 
+Q 183.183392 183.181124 273.164324 147.444942 
+" clip-path="url(#p1bf8a8bff4)" style="fill: none; opacity: 0.75; stroke: #1f2933; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 266.035105 146.8332 
+L 273.164324 147.444942 
+L 268.397399 152.781272 
+z
+" clip-path="url(#p1bf8a8bff4)" style="fill: #1f2933; opacity: 0.75; stroke: #1f2933; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 302.94 368.0028 
+C 320.194856 368.0028 336.745321 361.147373 348.946347 348.946347 
+C 361.147373 336.745321 368.0028 320.194856 368.0028 302.94 
+C 368.0028 285.685144 361.147373 269.134679 348.946347 256.933653 
+C 336.745321 244.732627 320.194856 237.8772 302.94 237.8772 
+C 285.685144 237.8772 269.134679 244.732627 256.933653 256.933653 
+C 244.732627 269.134679 237.8772 285.685144 237.8772 302.94 
+C 237.8772 320.194856 244.732627 336.745321 256.933653 348.946347 
+C 269.134679 361.147373 285.685144 368.0028 302.94 368.0028 
+z
+" clip-path="url(#p1bf8a8bff4)" style="fill: #e6f4ea; stroke: #2f855a; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="302.94" y="116.897181" transform="rotate(-0 302.94 116.897181)">① 假设生成</text>
+   </g>
+   <g id="text_2">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(266.938516 146.769622)">LLM + 科学知识库</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(267.524883 156.316716)">→ 提出可检验猜想</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="468.5544" y="282.511581" transform="rotate(-0 468.5544 282.511581)">② 仿真验证</text>
+   </g>
+   <g id="text_4">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(443.0544 312.307522)">神经仿真代理</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(422.573384 322.007616)">AlphaFold / OpenFold</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="302.94" y="448.125981" transform="rotate(-0 302.94 448.125981)">③ 实验执行</text>
+   </g>
+   <g id="text_6">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(277.44 477.998422)">自动化实验室</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(271.822031 487.545516)">机器人 + 微流控</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="137.3256" y="282.511581" transform="rotate(-0 137.3256 282.511581)">④ 数据 + 复盘</text>
+   </g>
+   <g id="text_8">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(97.707631 312.384022)">结果分析 + 异常检测</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(111.8256 321.931116)">更新知识图谱</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2f855a" x="302.94" y="291.52425" transform="rotate(-0 302.94 291.52425)">AI Scientist</text>
+   </g>
+   <g id="text_10">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2f855a" x="302.94" y="320.251102" transform="rotate(-0 302.94 320.251102)">(自主循环)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="24.9444" y="40.963575" transform="rotate(-0 24.9444 40.963575)">Fig 16.4 | AI for Science 闭环：从'AI 辅助科研'到'AI 主导科研'</text>
+   </g>
+   <g id="text_12">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="24.9444" y="61.411837" transform="rotate(-0 24.9444 61.411837)">未来 10 年最大科学杠杆：AI 提出假设 + 仿真验证 + 自动实验 + 持续学习。</text>
+   </g>
+   <g id="text_13">
+    <g id="patch_11">
+     <path d="M 74.565938 547.359852 
+L 531.314062 547.359852 
+Q 534.164062 547.359852 534.164062 544.509852 
+L 534.164062 534.554148 
+Q 534.164062 531.704148 531.314062 531.704148 
+L 74.565938 531.704148 
+Q 71.715938 531.704148 71.715938 534.554148 
+L 71.715938 544.509852 
+Q 71.715938 547.359852 74.565938 547.359852 
+z
+" style="fill: #e6f4ea; stroke: #2f855a; stroke-width: 0.8; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="302.94" y="542.505945" transform="rotate(-0 302.94 542.505945)">代表：AlphaFold (蛋白结构)、AlphaProteo (蛋白设计)、Materials Project + AI、AI Scientist (Sakana)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1bf8a8bff4">
+   <rect x="7.2" y="7.2" width="591.48" height="591.48"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1001.88pt" height="497.88pt" viewBox="0 0 1001.88 497.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-20T03:31:34.939724</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 497.88 
+L 1001.88 497.88 
+L 1001.88 0 
+L 0 0 
+z
+" style="fill: #fafaf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 49.520571 183.324857 
+L 211.749429 183.324857 
+Q 222.329571 183.324857 222.329571 172.964571 
+L 222.329571 76.268571 
+Q 222.329571 65.908286 211.749429 65.908286 
+L 49.520571 65.908286 
+Q 38.940429 65.908286 38.940429 76.268571 
+L 38.940429 172.964571 
+Q 38.940429 183.324857 49.520571 183.324857 
+z
+" clip-path="url(#p63c6736e81)" style="fill: #7a6f9b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 296.390571 183.324857 
+L 458.619429 183.324857 
+Q 469.199571 183.324857 469.199571 172.964571 
+L 469.199571 76.268571 
+Q 469.199571 65.908286 458.619429 65.908286 
+L 296.390571 65.908286 
+Q 285.810429 65.908286 285.810429 76.268571 
+L 285.810429 172.964571 
+Q 285.810429 183.324857 296.390571 183.324857 
+z
+" clip-path="url(#p63c6736e81)" style="fill: #1e5c97; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 543.260571 183.324857 
+L 705.489429 183.324857 
+Q 716.069571 183.324857 716.069571 172.964571 
+L 716.069571 76.268571 
+Q 716.069571 65.908286 705.489429 65.908286 
+L 543.260571 65.908286 
+Q 532.680429 65.908286 532.680429 76.268571 
+L 532.680429 172.964571 
+Q 532.680429 183.324857 543.260571 183.324857 
+z
+" clip-path="url(#p63c6736e81)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 790.130571 183.324857 
+L 952.359429 183.324857 
+Q 962.939571 183.324857 962.939571 172.964571 
+L 962.939571 76.268571 
+Q 962.939571 65.908286 952.359429 65.908286 
+L 790.130571 65.908286 
+Q 779.550429 65.908286 779.550429 76.268571 
+L 779.550429 172.964571 
+Q 779.550429 183.324857 790.130571 183.324857 
+z
+" clip-path="url(#p63c6736e81)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 296.390571 390.530571 
+L 705.489429 390.530571 
+Q 716.069571 390.530571 716.069571 380.170286 
+L 716.069571 283.474286 
+Q 716.069571 273.114 705.489429 273.114 
+L 296.390571 273.114 
+Q 285.810429 273.114 285.810429 283.474286 
+L 285.810429 380.170286 
+Q 285.810429 390.530571 296.390571 390.530571 
+z
+" clip-path="url(#p63c6736e81)" style="fill: #2f855a; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="130.635" y="107.26725" transform="rotate(-0 130.635 107.26725)">Teacher</text>
+   </g>
+   <g id="text_2">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(103.800234 136.044708)">Llama-3-70B</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(98.177617 145.591801)">(FP16, 140 GB)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="377.505" y="106.986312" transform="rotate(-0 377.505 106.986312)">① Distillation</text>
+   </g>
+   <g id="text_4">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(353.59875 136.044708)">8B Student</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(336.318516 145.591801)">学 Teacher 输出分布</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="624.375" y="107.476156" transform="rotate(-0 624.375 107.476156)">② Pruning</text>
+   </g>
+   <g id="text_6">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(605.139102 135.503098)">剪掉 50%</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(598.382266 146.090911)">冗余 weights</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="871.245" y="106.986312" transform="rotate(-0 871.245 106.986312)">③ Quantization</text>
+   </g>
+   <g id="text_8">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(846.585039 136.044708)">INT4 / INT2</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(843.402852 145.591801)">GPTQ / AWQ</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 220.804715 124.616571 
+Q 254.069128 124.616571 285.656489 124.616571 
+" style="fill: none; stroke: #1f2933; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 281.856489 122.716571 
+L 285.656489 124.616571 
+L 281.856489 126.516571 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 467.674715 124.616571 
+Q 500.939128 124.616571 532.526489 124.616571 
+" style="fill: none; stroke: #1f2933; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 528.726489 122.716571 
+L 532.526489 124.616571 
+L 528.726489 126.516571 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 714.544715 124.616571 
+Q 747.809128 124.616571 779.396489 124.616571 
+" style="fill: none; stroke: #1f2933; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 775.596489 122.716571 
+L 779.396489 124.616571 
+L 775.596489 126.516571 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="500.94" y="318.079557" transform="rotate(-0 500.94 318.079557)">Final Edge Model</text>
+   </g>
+   <g id="text_10">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="500.94" y="355.071295" transform="rotate(-0 500.94 355.071295)">8B → 1B effective → INT4 → ~500 MB → 可塞进手机</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 500.94 181.869207 
+Q 500.94 228.216946 500.94 272.887635 
+" style="fill: none; stroke: #1f2933; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 502.84 269.087635 
+L 500.94 272.887635 
+L 499.04 269.087635 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="783.077143" y="248.94" transform="rotate(-0 783.077143 248.94)">压缩效果</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="783.077143" y="276.567429" transform="rotate(-0 783.077143 276.567429)">内存</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2f855a" x="881.825143" y="276.567429" transform="rotate(-0 881.825143 276.567429)">280× ↓</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="783.077143" y="304.194857" transform="rotate(-0 783.077143 304.194857)">延迟</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2f855a" x="881.825143" y="304.194857" transform="rotate(-0 881.825143 304.194857)">20× ↓</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="783.077143" y="331.822286" transform="rotate(-0 783.077143 331.822286)">精度损失</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2f855a" x="881.825143" y="331.822286" transform="rotate(-0 881.825143 331.822286)">&lt; 5%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="783.077143" y="359.449714" transform="rotate(-0 783.077143 359.449714)">功耗</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2f855a" x="881.825143" y="359.449714" transform="rotate(-0 881.825143 359.449714)">100× ↓</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="42.467143" y="32.318679" transform="rotate(-0 42.467143 32.318679)">Fig 14.4 | 模型压缩管线：蒸馏 (架构小) + 剪枝 (参数少) + 量化 (精度低)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p63c6736e81">
+   <rect x="7.2" y="7.2" width="987.48" height="483.48"/>
+  </clipPath>
+ </defs>
+</svg>

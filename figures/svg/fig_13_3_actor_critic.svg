@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="996.627273pt" height="444.78pt" viewBox="0 0 996.627273 444.78" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-20T03:29:15.656166</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 444.78 
+L 996.627273 444.78 
+L 996.627273 0 
+L 0 0 
+z
+" style="fill: #fafaf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 58.714265 199.960757 
+L 174.378371 199.960757 
+Q 179.238207 199.960757 179.238207 194.632971 
+L 179.238207 137.092886 
+Q 179.238207 131.7651 174.378371 131.7651 
+L 58.714265 131.7651 
+Q 53.854429 131.7651 53.854429 137.092886 
+L 53.854429 194.632971 
+Q 53.854429 199.960757 58.714265 199.960757 
+z
+" clip-path="url(#p21b4b61f93)" style="fill: #1e5c97; opacity: 0.92; stroke: #1f2933; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 253.10772 199.960757 
+L 368.771825 199.960757 
+Q 373.631662 199.960757 373.631662 194.632971 
+L 373.631662 137.092886 
+Q 373.631662 131.7651 368.771825 131.7651 
+L 253.10772 131.7651 
+Q 248.247884 131.7651 248.247884 137.092886 
+L 248.247884 194.632971 
+Q 248.247884 199.960757 253.10772 199.960757 
+z
+" clip-path="url(#p21b4b61f93)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="116.546318" y="168.9816" transform="rotate(-0 116.546318 168.9816)">Policy π_θ(a|s)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(269.710632 163.684366)">采样整条 trajectory</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(276.191335 173.854929)">→ 总 return G_t</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 179.292014 165.862929 
+Q 213.740128 165.862929 247.070207 165.862929 
+" style="fill: none; stroke: #1f2933; stroke-linecap: round"/>
+    <path d="M 243.270207 163.962929 
+L 247.070207 165.862929 
+L 243.270207 167.762929 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 309.373207 223.220483 
+Q 221.594247 153.84427 119.728131 196.489187 
+" style="fill: none; stroke: #b45309; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 123.967077 196.774383 
+L 119.728131 196.489187 
+L 122.499656 193.269148 
+z
+" style="fill: #b45309; stroke: #b45309; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #b45309" x="225.892636" y="251.1075" transform="rotate(-0 225.892636 251.1075)">用 G_t 更新 θ</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="250.191818" y="341.679857" transform="rotate(-0 250.191818 341.679857)">∇_θ J(θ) = E[∇_θ log π_θ(a_t|s_t) · G_t]</text>
+   </g>
+   <g id="text_5">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b45309" x="250.191818" y="400.2855" transform="rotate(-0 250.191818 400.2855)">问题：G_t 高方差 → 训练不稳；必须等到 episode 结束</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="250.191818" y="58.635" transform="rotate(-0 250.191818 58.635)">(a) REINFORCE: 纯 Policy Gradient (Monte Carlo)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_6">
+    <path d="M 530.65872 173.321829 
+L 641.462989 173.321829 
+Q 646.322825 173.321829 646.322825 167.994043 
+L 646.322825 110.453957 
+Q 646.322825 105.126171 641.462989 105.126171 
+L 530.65872 105.126171 
+Q 525.798884 105.126171 525.798884 110.453957 
+L 525.798884 167.994043 
+Q 525.798884 173.321829 530.65872 173.321829 
+z
+" clip-path="url(#p54af15e38f)" style="fill: #1e5c97; opacity: 0.92; stroke: #1f2933; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 530.65872 279.877543 
+L 641.462989 279.877543 
+Q 646.322825 279.877543 646.322825 274.549757 
+L 646.322825 217.009671 
+Q 646.322825 211.681886 641.462989 211.681886 
+L 530.65872 211.681886 
+Q 525.798884 211.681886 525.798884 217.009671 
+L 525.798884 274.549757 
+Q 525.798884 279.877543 530.65872 279.877543 
+z
+" clip-path="url(#p54af15e38f)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 725.052175 226.599686 
+L 840.71628 226.599686 
+Q 845.576116 226.599686 845.576116 221.2719 
+L 845.576116 147.748457 
+Q 845.576116 142.420671 840.71628 142.420671 
+L 725.052175 142.420671 
+Q 720.192338 142.420671 720.192338 147.748457 
+L 720.192338 221.2719 
+Q 720.192338 226.599686 725.052175 226.599686 
+z
+" clip-path="url(#p54af15e38f)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 885.426775 226.599686 
+L 976.791698 226.599686 
+Q 981.651535 226.599686 981.651535 221.2719 
+L 981.651535 147.748457 
+Q 981.651535 142.420671 976.791698 142.420671 
+L 885.426775 142.420671 
+Q 880.566938 142.420671 880.566938 147.748457 
+L 880.566938 221.2719 
+Q 880.566938 226.599686 885.426775 226.599686 
+z
+" clip-path="url(#p54af15e38f)" style="fill: #2f855a; opacity: 0.92; stroke: #1f2933; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="586.060855" y="142.237008" transform="rotate(-0 586.060855 142.237008)">Actor: π_θ(a|s)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="586.060855" y="248.729558" transform="rotate(-0 586.060855 248.729558)">Critic: V_φ(s)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="782.884227" y="176.94492" transform="rotate(-0 782.884227 176.94492)">(s, a, r, s')</text>
+   </g>
+   <g id="text_10">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="782.884227" y="202.881504" transform="rotate(-0 782.884227 202.881504)">环境交互</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="931.109236" y="176.603826" transform="rotate(-0 931.109236 176.603826)">A = r + γV(s') − V(s)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="931.109236" y="205.524147" transform="rotate(-0 931.109236 205.524147)">Advantage</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 646.080308 140.2732 
+Q 683.257628 163.199064 719.483308 185.538087 
+" style="fill: none; stroke: #1f2933; stroke-linecap: round"/>
+    <path d="M 717.246137 181.926292 
+L 719.483308 185.538087 
+L 715.251569 185.160747 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 646.080308 244.730514 
+Q 683.257628 221.80465 719.483308 199.465627 
+" style="fill: none; stroke: #1f2933; stroke-linecap: round"/>
+    <path d="M 715.251569 199.842967 
+L 719.483308 199.465627 
+L 717.246137 203.077422 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 845.63022 187.174071 
+Q 863.068844 187.174071 879.389434 187.174071 
+" style="fill: none; stroke: #1f2933; stroke-linecap: round"/>
+    <path d="M 875.589434 185.274071 
+L 879.389434 187.174071 
+L 875.589434 189.074071 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 890.712865 223.163384 
+Q 754.953183 106.989198 589.288741 169.958541 
+" style="fill: none; stroke: #2f855a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 593.51587 170.384426 
+L 589.288741 169.958541 
+L 592.165727 166.832369 
+z
+" style="fill: #2f855a; stroke: #2f855a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2f855a" x="722.136273" y="299.057571" transform="rotate(-0 722.136273 299.057571)">用 A 更新 θ</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="746.435455" y="373.646571" transform="rotate(-0 746.435455 373.646571)">∇_θ J(θ) = E[∇_θ log π_θ(a|s) · A(s,a)]</text>
+   </g>
+   <g id="text_15">
+    <text style="font-style: italic; font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2f855a" x="746.435455" y="416.268857" transform="rotate(-0 746.435455 416.268857)">Critic 提供 baseline → 低方差 + 单步更新</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="746.435455" y="58.635" transform="rotate(-0 746.435455 58.635)">(b) Actor-Critic: PG + 价值函数 baseline</text>
+   </g>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="500.94" y="17.4" transform="rotate(-0 500.94 17.4)">Fig 13.3 | Actor-Critic = 用价值函数当 baseline 降低 Policy Gradient 方差</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p21b4b61f93">
+   <rect x="7.2" y="64.635" width="485.983636" height="372.945"/>
+  </clipPath>
+  <clipPath id="p54af15e38f">
+   <rect x="503.443636" y="64.635" width="485.983636" height="372.945"/>
+  </clipPath>
+ </defs>
+</svg>

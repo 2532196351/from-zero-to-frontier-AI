@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="999.045241pt" height="544.14pt" viewBox="0 0 999.045241 544.14" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-19T20:04:53.719378</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 544.14 
+L 999.045241 544.14 
+L 999.045241 0 
+L 0 0 
+z
+" style="fill: #fafaf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 23.268754 273.004984 
+L 312.506326 273.004984 
+Q 317.326952 273.004984 317.326952 268.447947 
+L 317.326952 55.786257 
+Q 317.326952 51.229221 312.506326 51.229221 
+L 23.268754 51.229221 
+Q 18.448128 51.229221 18.448128 55.786257 
+L 18.448128 268.447947 
+Q 18.448128 273.004984 23.268754 273.004984 
+z
+" clip-path="url(#p6251d48603)" style="fill: #1e5c97; opacity: 0.18; stroke: #1e5c97; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e5c97" transform="translate(141.88754 76.339544)">监督学习</text>
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e5c97" transform="translate(132.10504 91.145732)">Supervised</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="29.696256" y="113.508716" transform="rotate(-0 29.696256 113.508716)">数据形式：</text>
+   </g>
+   <g id="text_3">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="29.696256" y="130.217849" transform="rotate(-0 29.696256 130.217849)">(x, y) 标注对</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="29.696256" y="159.079078" transform="rotate(-0 29.696256 159.079078)">学习目标：</text>
+   </g>
+   <g id="text_5">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="29.696256" y="175.788211" transform="rotate(-0 29.696256 175.788211)">学 f: x → y</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="29.696256" y="204.64944" transform="rotate(-0 29.696256 204.64944)">代表任务：</text>
+   </g>
+   <g id="text_7">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="29.696256" y="221.358573" transform="rotate(-0 29.696256 221.358573)">分类、回归、翻译</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 354.903834 273.004984 
+L 644.141406 273.004984 
+Q 648.962033 273.004984 648.962033 268.447947 
+L 648.962033 55.786257 
+Q 648.962033 51.229221 644.141406 51.229221 
+L 354.903834 51.229221 
+Q 350.083208 51.229221 350.083208 55.786257 
+L 350.083208 268.447947 
+Q 350.083208 273.004984 354.903834 273.004984 
+z
+" clip-path="url(#p9563e51557)" style="fill: #3f8eab; opacity: 0.18; stroke: #3f8eab; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #3f8eab" transform="translate(467.02262 76.441919)">无监督学习</text>
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #3f8eab" transform="translate(455.55723 91.043357)">Unsupervised</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="361.331336" y="113.508716" transform="rotate(-0 361.331336 113.508716)">数据形式：</text>
+   </g>
+   <g id="text_10">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="361.331336" y="130.217849" transform="rotate(-0 361.331336 130.217849)">只有 x，无 y</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="361.331336" y="159.079078" transform="rotate(-0 361.331336 159.079078)">学习目标：</text>
+   </g>
+   <g id="text_12">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="361.331336" y="175.788211" transform="rotate(-0 361.331336 175.788211)">找结构</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="361.331336" y="204.64944" transform="rotate(-0 361.331336 204.64944)">代表任务：</text>
+   </g>
+   <g id="text_14">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="361.331336" y="221.358573" transform="rotate(-0 361.331336 221.358573)">聚类、降维、密度估计</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_4">
+    <path d="M 686.538914 273.004984 
+L 975.776487 273.004984 
+Q 980.597113 273.004984 980.597113 268.447947 
+L 980.597113 55.786257 
+Q 980.597113 51.229221 975.776487 51.229221 
+L 686.538914 51.229221 
+Q 681.718288 51.229221 681.718288 55.786257 
+L 681.718288 268.447947 
+Q 681.718288 273.004984 686.538914 273.004984 
+z
+" clip-path="url(#p2ac2572a4d)" style="fill: #c6692b; opacity: 0.18; stroke: #c6692b; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #c6692b" transform="translate(798.657701 76.339544)">半监督学习</text>
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #c6692b" transform="translate(778.138013 91.145732)">Semi-supervised</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="692.966416" y="113.508716" transform="rotate(-0 692.966416 113.508716)">数据形式：</text>
+   </g>
+   <g id="text_17">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="692.966416" y="130.217849" transform="rotate(-0 692.966416 130.217849)">少量 (x,y) + 大量 x</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="692.966416" y="159.079078" transform="rotate(-0 692.966416 159.079078)">学习目标：</text>
+   </g>
+   <g id="text_19">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="692.966416" y="175.788211" transform="rotate(-0 692.966416 175.788211)">用 unlabel x 辅助</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="692.966416" y="204.64944" transform="rotate(-0 692.966416 204.64944)">代表任务：</text>
+   </g>
+   <g id="text_21">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="692.966416" y="221.358573" transform="rotate(-0 692.966416 221.358573)">医疗影像（标注贵）</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_5">
+    <path d="M 23.268754 526.306915 
+L 312.506326 526.306915 
+Q 317.326952 526.306915 317.326952 521.749879 
+L 317.326952 309.088189 
+Q 317.326952 304.531153 312.506326 304.531153 
+L 23.268754 304.531153 
+Q 18.448128 304.531153 18.448128 309.088189 
+L 18.448128 521.749879 
+Q 18.448128 526.306915 23.268754 526.306915 
+z
+" clip-path="url(#p55af8c079c)" style="fill: #c6692b; opacity: 0.18; stroke: #c6692b; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #c6692b" transform="translate(135.38754 329.641476)">自监督学习</text>
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #c6692b" transform="translate(118.246837 344.447663)">Self-supervised</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="29.696256" y="366.810648" transform="rotate(-0 29.696256 366.810648)">数据形式：</text>
+   </g>
+   <g id="text_24">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="29.696256" y="383.519781" transform="rotate(-0 29.696256 383.519781)">x 自己定义 y</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="29.696256" y="412.38101" transform="rotate(-0 29.696256 412.38101)">学习目标：</text>
+   </g>
+   <g id="text_26">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="29.696256" y="429.090143" transform="rotate(-0 29.696256 429.090143)">预训练表征</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="29.696256" y="457.951372" transform="rotate(-0 29.696256 457.951372)">代表任务：</text>
+   </g>
+   <g id="text_28">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(29.696256 464.551817)">LLM (predict next token)</text>
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(29.696256 474.660505)">CLIP, MAE</text>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_6">
+    <path d="M 354.903834 526.306915 
+L 644.141406 526.306915 
+Q 648.962033 526.306915 648.962033 521.749879 
+L 648.962033 309.088189 
+Q 648.962033 304.531153 644.141406 304.531153 
+L 354.903834 304.531153 
+Q 350.083208 304.531153 350.083208 309.088189 
+L 350.083208 521.749879 
+Q 350.083208 526.306915 354.903834 526.306915 
+z
+" clip-path="url(#pde003ee75b)" style="fill: #b45309; opacity: 0.18; stroke: #b45309; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #b45309" transform="translate(473.52262 329.743851)">强化学习</text>
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #b45309" transform="translate(451.833948 344.345288)">Reinforcement</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="361.331336" y="366.810648" transform="rotate(-0 361.331336 366.810648)">数据形式：</text>
+   </g>
+   <g id="text_31">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="361.331336" y="383.519781" transform="rotate(-0 361.331336 383.519781)">(s, a, r) 序列</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="361.331336" y="412.38101" transform="rotate(-0 361.331336 412.38101)">学习目标：</text>
+   </g>
+   <g id="text_33">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="361.331336" y="429.090143" transform="rotate(-0 361.331336 429.090143)">学策略 π: s → a</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="361.331336" y="457.951372" transform="rotate(-0 361.331336 457.951372)">代表任务：</text>
+   </g>
+   <g id="text_35">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="361.331336" y="474.660505" transform="rotate(-0 361.331336 474.660505)">AlphaGo, RLHF, 机器人</text>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="831.157701" y="309.088189" transform="rotate(-0 831.157701 309.088189)">Modern AI 是多范式融合</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1e5c97" x="686.538914" y="339.46843" transform="rotate(-0 686.538914 339.46843)">ChatGPT</text>
+   </g>
+   <g id="text_38">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="782.951439" y="339.46843" transform="rotate(-0 782.951439 339.46843)">自监督预训练 + 监督 SFT + 强化对齐</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1e5c97" x="686.538914" y="375.92472" transform="rotate(-0 686.538914 375.92472)">AlphaGo</text>
+   </g>
+   <g id="text_40">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="782.951439" y="375.92472" transform="rotate(-0 782.951439 375.92472)">监督模仿学习 + 自博弈强化</text>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1e5c97" x="686.538914" y="412.38101" transform="rotate(-0 686.538914 412.38101)">Stable Diffusion</text>
+   </g>
+   <g id="text_42">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="782.951439" y="412.38101" transform="rotate(-0 782.951439 412.38101)">自监督预训练 + 监督文本对齐</text>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1e5c97" x="686.538914" y="448.8373" transform="rotate(-0 686.538914 448.8373)">CLIP</text>
+   </g>
+   <g id="text_44">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="782.951439" y="448.8373" transform="rotate(-0 782.951439 448.8373)">对比自监督 + 多模态对齐</text>
+   </g>
+   <g id="text_45">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1e5c97" x="686.538914" y="485.293589" transform="rotate(-0 686.538914 485.293589)">AlphaFold</text>
+   </g>
+   <g id="text_46">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="782.951439" y="485.293589" transform="rotate(-0 782.951439 485.293589)">监督学习 + 进化信息自监督</text>
+   </g>
+  </g>
+  <g id="text_47">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="500.94" y="17.495625" transform="rotate(-0 500.94 17.495625)">Fig 4.1 | 五种学习范式 + 现代 AI 系统的多范式融合</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6251d48603">
+   <rect x="7.2" y="40.596136" width="321.37508" height="243.041932"/>
+  </clipPath>
+  <clipPath id="p9563e51557">
+   <rect x="338.83508" y="40.596136" width="321.37508" height="243.041932"/>
+  </clipPath>
+  <clipPath id="p2ac2572a4d">
+   <rect x="670.47016" y="40.596136" width="321.37508" height="243.041932"/>
+  </clipPath>
+  <clipPath id="p55af8c079c">
+   <rect x="7.2" y="293.898068" width="321.37508" height="243.041932"/>
+  </clipPath>
+  <clipPath id="pde003ee75b">
+   <rect x="338.83508" y="293.898068" width="321.37508" height="243.041932"/>
+  </clipPath>
+ </defs>
+</svg>

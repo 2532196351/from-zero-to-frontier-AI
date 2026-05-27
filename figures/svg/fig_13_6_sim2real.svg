@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1001.88pt" height="497.88pt" viewBox="0 0 1001.88 497.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-20T03:29:17.904955</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 497.88 
+L 1001.88 497.88 
+L 1001.88 0 
+L 0 0 
+z
+" style="fill: #fafaf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 42.467143 183.324857 
+L 239.963143 183.324857 
+Q 250.543286 183.324857 250.543286 172.964571 
+L 250.543286 62.454857 
+Q 250.543286 52.094571 239.963143 52.094571 
+L 42.467143 52.094571 
+Q 31.887 52.094571 31.887 62.454857 
+L 31.887 172.964571 
+Q 31.887 183.324857 42.467143 183.324857 
+z
+" clip-path="url(#p15cde95877)" style="fill: #3f8eab; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 366.924857 183.324857 
+L 634.955143 183.324857 
+Q 645.535286 183.324857 645.535286 172.964571 
+L 645.535286 62.454857 
+Q 645.535286 52.094571 634.955143 52.094571 
+L 366.924857 52.094571 
+Q 356.344714 52.094571 356.344714 62.454857 
+L 356.344714 172.964571 
+Q 356.344714 183.324857 366.924857 183.324857 
+z
+" clip-path="url(#p15cde95877)" style="fill: #b45309; opacity: 0.9; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 761.916857 183.324857 
+L 959.412857 183.324857 
+Q 969.993 183.324857 969.993 172.964571 
+L 969.993 62.454857 
+Q 969.993 52.094571 959.412857 52.094571 
+L 761.916857 52.094571 
+Q 751.336714 52.094571 751.336714 62.454857 
+L 751.336714 172.964571 
+Q 751.336714 183.324857 761.916857 183.324857 
+z
+" clip-path="url(#p15cde95877)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 41.056457 389.839886 
+L 241.373829 389.839886 
+Q 249.837943 389.839886 249.837943 381.551657 
+L 249.837943 240.651771 
+Q 249.837943 232.363543 241.373829 232.363543 
+L 41.056457 232.363543 
+Q 32.592343 232.363543 32.592343 240.651771 
+L 32.592343 381.551657 
+Q 32.592343 389.839886 41.056457 389.839886 
+z
+" clip-path="url(#p15cde95877)" style="fill: #1e5c97; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 280.873029 389.839886 
+L 481.1904 389.839886 
+Q 489.654514 389.839886 489.654514 381.551657 
+L 489.654514 240.651771 
+Q 489.654514 232.363543 481.1904 232.363543 
+L 280.873029 232.363543 
+Q 272.408914 232.363543 272.408914 240.651771 
+L 272.408914 381.551657 
+Q 272.408914 389.839886 280.873029 389.839886 
+z
+" clip-path="url(#p15cde95877)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 520.6896 389.839886 
+L 721.006971 389.839886 
+Q 729.471086 389.839886 729.471086 381.551657 
+L 729.471086 240.651771 
+Q 729.471086 232.363543 721.006971 232.363543 
+L 520.6896 232.363543 
+Q 512.225486 232.363543 512.225486 240.651771 
+L 512.225486 381.551657 
+Q 512.225486 389.839886 520.6896 389.839886 
+z
+" clip-path="url(#p15cde95877)" style="fill: #2f855a; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 760.506171 389.839886 
+L 960.823543 389.839886 
+Q 969.287657 389.839886 969.287657 381.551657 
+L 969.287657 240.651771 
+Q 969.287657 232.363543 960.823543 232.363543 
+L 760.506171 232.363543 
+Q 752.042057 232.363543 752.042057 240.651771 
+L 752.042057 381.551657 
+Q 752.042057 389.839886 760.506171 389.839886 
+z
+" clip-path="url(#p15cde95877)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="141.215143" y="93.734473" transform="rotate(-0 141.215143 93.734473)">Simulation</text>
+   </g>
+   <g id="text_2">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="141.215143" y="127.145009" transform="rotate(-0 141.215143 127.145009)">MuJoCo / Isaac Sim</text>
+   </g>
+   <g id="text_3">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="141.215143" y="161.538826" transform="rotate(-0 141.215143 161.538826)">便宜 + 快 + 安全</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="500.94" y="93.794395" transform="rotate(-0 500.94 93.794395)">Reality Gap</text>
+   </g>
+   <g id="text_5">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(449.570117 122.193806)">传感器噪声 / 摩擦 / 延迟 /</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(462.095 132.027775)">光照变化 / 部件磨损</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="860.664857" y="93.734473" transform="rotate(-0 860.664857 93.734473)">Real Robot</text>
+   </g>
+   <g id="text_7">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="860.664857" y="127.145009" transform="rotate(-0 860.664857 127.145009)">贵 + 慢 + 有风险</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 249.017568 117.709714 
+Q 303.444825 117.709714 356.19503 117.709714 
+" style="fill: none; stroke: #1f2933; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 352.39503 115.809714 
+L 356.19503 117.709714 
+L 352.39503 119.609714 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 644.009568 117.709714 
+Q 698.436825 117.709714 751.18703 117.709714 
+" style="fill: none; stroke: #1f2933; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 747.38703 115.809714 
+L 751.18703 117.709714 
+L 747.38703 119.609714 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="141.215143" y="279.517272" transform="rotate(-0 141.215143 279.517272)">Domain Randomization</text>
+   </g>
+   <g id="text_9">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(107.215143 336.216065)">训练时大量随机化</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(101.170846 346.018158)">光照/摩擦/噪声/质量</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="381.031714" y="279.550085" transform="rotate(-0 381.031714 279.550085)">System Identification</text>
+   </g>
+   <g id="text_11">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(355.531714 336.343565)">测量真实参数</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(341.201246 345.890658)">精调 sim 与真实匹配</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="620.848286" y="279.527936" transform="rotate(-0 620.848286 279.527936)">Few-shot Fine-tuning</text>
+   </g>
+   <g id="text_13">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(595.230083 336.343565)">sim 预训练 +</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(586.848286 345.890658)">少量真实样本微调</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="860.664857" y="279.56485" transform="rotate(-0 860.664857 279.56485)">Sim-to-Real Co-training</text>
+   </g>
+   <g id="text_15">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(821.625287 336.373448)">联合训 sim + real，</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(822.414857 345.920541)">让网络学跨域不变量</text>
+   </g>
+   <g id="text_16">
+    <text style="font-style: italic; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="500.94" y="428.518286" transform="rotate(-0 500.94 428.518286)">实践：往往组合用 — Domain Randomization 通常是基础。</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="35.413714" y="25.411821" transform="rotate(-0 35.413714 25.411821)">Fig 13.6 | Sim-to-Real：跨过现实鸿沟的 4 大策略</text>
+   </g>
+   <g id="text_18">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="35.413714" y="43.249121" transform="rotate(-0 35.413714 43.249121)">具身智能（机器人 / 自动驾驶）的真正瓶颈：仿真训出来的策略到真实物理世界往往不工作。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p15cde95877">
+   <rect x="7.2" y="7.2" width="987.48" height="483.48"/>
+  </clipPath>
+ </defs>
+</svg>

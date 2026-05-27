@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1001.88pt" height="430.092pt" viewBox="0 0 1001.88 430.092" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-20T03:29:14.913639</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 430.092 
+L 1001.88 430.092 
+L 1001.88 0 
+L 0 0 
+z
+" style="fill: #fafaf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 34.56216 194.31729 
+L 106.87644 194.31729 
+Q 111.76254 194.31729 111.76254 189.192296 
+L 111.76254 144.092353 
+Q 111.76254 138.96736 106.87644 138.96736 
+L 34.56216 138.96736 
+Q 29.67606 138.96736 29.67606 144.092353 
+L 29.67606 189.192296 
+Q 29.67606 194.31729 34.56216 194.31729 
+z
+" clip-path="url(#p25c2023102)" style="fill: #3f8eab; opacity: 0.92; stroke: #1f2933; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 146.94246 194.31729 
+L 229.02894 194.31729 
+Q 233.91504 194.31729 233.91504 189.192296 
+L 233.91504 144.092353 
+Q 233.91504 138.96736 229.02894 138.96736 
+L 146.94246 138.96736 
+Q 142.05636 138.96736 142.05636 144.092353 
+L 142.05636 189.192296 
+Q 142.05636 194.31729 146.94246 194.31729 
+z
+" clip-path="url(#p25c2023102)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 269.09496 194.31729 
+L 351.18144 194.31729 
+Q 356.06754 194.31729 356.06754 189.192296 
+L 356.06754 144.092353 
+Q 356.06754 138.96736 351.18144 138.96736 
+L 269.09496 138.96736 
+Q 264.20886 138.96736 264.20886 144.092353 
+L 264.20886 189.192296 
+Q 264.20886 194.31729 269.09496 194.31729 
+z
+" clip-path="url(#p25c2023102)" style="fill: #3f8eab; opacity: 0.92; stroke: #1f2933; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 391.24746 194.31729 
+L 473.33394 194.31729 
+Q 478.22004 194.31729 478.22004 189.192296 
+L 478.22004 144.092353 
+Q 478.22004 138.96736 473.33394 138.96736 
+L 391.24746 138.96736 
+Q 386.36136 138.96736 386.36136 144.092353 
+L 386.36136 189.192296 
+Q 386.36136 194.31729 391.24746 194.31729 
+z
+" clip-path="url(#p25c2023102)" style="fill: #2f855a; opacity: 0.92; stroke: #1f2933; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="70.7193" y="170.013575" transform="rotate(-0 70.7193 170.013575)">s_t</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="187.9857" y="169.477481" transform="rotate(-0 187.9857 169.477481)">a_t (ε-greedy)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="310.1382" y="169.732637" transform="rotate(-0 310.1382 169.732637)">s_{t+1}</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="432.2907" y="169.732637" transform="rotate(-0 432.2907 169.732637)">max_a Q</text>
+   </g>
+   <g id="text_5">
+    <text style="font-style: italic; font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #2f855a" transform="translate(406.86695 220.887003)">(贪心！与实际</text>
+    <text style="font-style: italic; font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #2f855a" transform="translate(409.9032 230.075003)">行动 a 无关)</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 111.807989 166.642325 
+Q 126.908953 166.642325 140.891883 166.642325 
+" style="fill: none; stroke: #1f2933; stroke-linecap: round"/>
+    <path d="M 137.091883 164.742325 
+L 140.891883 166.642325 
+L 137.091883 168.542325 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 233.960489 166.642325 
+Q 249.061453 166.642325 263.044383 166.642325 
+" style="fill: none; stroke: #1f2933; stroke-linecap: round"/>
+    <path d="M 259.244383 164.742325 
+L 263.044383 166.642325 
+L 259.244383 168.542325 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 356.112989 166.642325 
+Q 371.213953 166.642325 385.196883 166.642325 
+" style="fill: none; stroke: #1f2933; stroke-linecap: round"/>
+    <path d="M 381.396883 164.742325 
+L 385.196883 166.642325 
+L 381.396883 168.542325 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <g id="patch_9">
+     <path d="M 80.307344 325.432755 
+L 422.702656 325.432755 
+Q 425.702656 325.432755 425.702656 322.432755 
+L 425.702656 312.24213 
+Q 425.702656 309.24213 422.702656 309.24213 
+L 80.307344 309.24213 
+Q 77.307344 309.24213 77.307344 312.24213 
+L 77.307344 322.432755 
+Q 77.307344 325.432755 80.307344 325.432755 
+z
+" style="fill: #f4ece0; stroke: #1f2933; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="251.505" y="320.39213" transform="rotate(-0 251.505 320.39213)">Q(s_t, a_t) ← Q(s_t, a_t) + α [r + γ max_a Q(s_{t+1}, a) − Q(s_t, a_t)]</text>
+   </g>
+   <g id="text_7">
+    <text style="font-style: italic; font-size: 8.8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e5c97" transform="translate(144.049437 376.321745)">用'最好的 next action'更新 → 与实际行为 policy 无关</text>
+    <text style="font-style: italic; font-size: 8.8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e5c97" transform="translate(157.811812 387.017045)">→ off-policy = 可用 replay buffer / 离线数据</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1e5c97" x="251.505" y="58.142455" transform="rotate(-0 251.505 58.142455)">(a) Q-Learning (off-policy)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_10">
+    <path d="M 533.43216 194.31729 
+L 605.74644 194.31729 
+Q 610.63254 194.31729 610.63254 189.192296 
+L 610.63254 144.092353 
+Q 610.63254 138.96736 605.74644 138.96736 
+L 533.43216 138.96736 
+Q 528.54606 138.96736 528.54606 144.092353 
+L 528.54606 189.192296 
+Q 528.54606 194.31729 533.43216 194.31729 
+z
+" clip-path="url(#p651743469b)" style="fill: #3f8eab; opacity: 0.92; stroke: #1f2933; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 645.81246 194.31729 
+L 727.89894 194.31729 
+Q 732.78504 194.31729 732.78504 189.192296 
+L 732.78504 144.092353 
+Q 732.78504 138.96736 727.89894 138.96736 
+L 645.81246 138.96736 
+Q 640.92636 138.96736 640.92636 144.092353 
+L 640.92636 189.192296 
+Q 640.92636 194.31729 645.81246 194.31729 
+z
+" clip-path="url(#p651743469b)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 767.96496 194.31729 
+L 850.05144 194.31729 
+Q 854.93754 194.31729 854.93754 189.192296 
+L 854.93754 144.092353 
+Q 854.93754 138.96736 850.05144 138.96736 
+L 767.96496 138.96736 
+Q 763.07886 138.96736 763.07886 144.092353 
+L 763.07886 189.192296 
+Q 763.07886 194.31729 767.96496 194.31729 
+z
+" clip-path="url(#p651743469b)" style="fill: #3f8eab; opacity: 0.92; stroke: #1f2933; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 890.11746 194.31729 
+L 972.20394 194.31729 
+Q 977.09004 194.31729 977.09004 189.192296 
+L 977.09004 144.092353 
+Q 977.09004 138.96736 972.20394 138.96736 
+L 890.11746 138.96736 
+Q 885.23136 138.96736 885.23136 144.092353 
+L 885.23136 189.192296 
+Q 885.23136 194.31729 890.11746 194.31729 
+z
+" clip-path="url(#p651743469b)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="569.5893" y="170.013575" transform="rotate(-0 569.5893 170.013575)">s_t</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="686.8557" y="169.477481" transform="rotate(-0 686.8557 169.477481)">a_t (ε-greedy)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="809.0082" y="169.732637" transform="rotate(-0 809.0082 169.732637)">s_{t+1}</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="931.1607" y="169.193965" transform="rotate(-0 931.1607 169.193965)">a_{t+1} (ε-greedy)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-style: italic; font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #c6692b" transform="translate(895.57695 220.889128)">(同样的 policy 选的</text>
+    <text style="font-style: italic; font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #c6692b" transform="translate(898.433825 230.256628)">实际 next action)</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 610.677989 166.642325 
+Q 625.778953 166.642325 639.761883 166.642325 
+" style="fill: none; stroke: #1f2933; stroke-linecap: round"/>
+    <path d="M 635.961883 164.742325 
+L 639.761883 166.642325 
+L 635.961883 168.542325 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 732.830489 166.642325 
+Q 747.931453 166.642325 761.914383 166.642325 
+" style="fill: none; stroke: #1f2933; stroke-linecap: round"/>
+    <path d="M 758.114383 164.742325 
+L 761.914383 166.642325 
+L 758.114383 168.542325 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 854.982989 166.642325 
+Q 870.083953 166.642325 884.066883 166.642325 
+" style="fill: none; stroke: #1f2933; stroke-linecap: round"/>
+    <path d="M 880.266883 164.742325 
+L 884.066883 166.642325 
+L 880.266883 168.542325 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <g id="patch_17">
+     <path d="M 581.93125 325.432755 
+L 918.81875 325.432755 
+Q 921.81875 325.432755 921.81875 322.432755 
+L 921.81875 312.24213 
+Q 921.81875 309.24213 918.81875 309.24213 
+L 581.93125 309.24213 
+Q 578.93125 309.24213 578.93125 312.24213 
+L 578.93125 322.432755 
+Q 578.93125 325.432755 581.93125 325.432755 
+z
+" style="fill: #f4ece0; stroke: #1f2933; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="750.375" y="320.39213" transform="rotate(-0 750.375 320.39213)">Q(s_t, a_t) ← Q(s_t, a_t) + α [r + γ Q(s_{t+1}, a_{t+1}) − Q(s_t, a_t)]</text>
+   </g>
+   <g id="text_15">
+    <text style="font-style: italic; font-size: 8.8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #c6692b" transform="translate(665.617938 376.194695)">用'实际下一动作'更新 → 跟着同一个 policy</text>
+    <text style="font-style: italic; font-size: 8.8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #c6692b" transform="translate(666.203688 387.017045)">→ on-policy = 更保守，但学不能在线策略</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #c6692b" x="750.375" y="58.142455" transform="rotate(-0 750.375 58.142455)">(b) SARSA (on-policy)</text>
+   </g>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="500.94" y="17.41125" transform="rotate(-0 500.94 17.41125)">Fig 13.2 | Q-Learning vs SARSA: 一字之差，离线/在线 RL 的分水岭</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p25c2023102">
+   <rect x="7.2" y="64.142455" width="488.61" height="358.749545"/>
+  </clipPath>
+  <clipPath id="p651743469b">
+   <rect x="506.07" y="64.142455" width="488.61" height="358.749545"/>
+  </clipPath>
+ </defs>
+</svg>

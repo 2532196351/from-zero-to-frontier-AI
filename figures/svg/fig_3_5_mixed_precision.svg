@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1001.88pt" height="497.88pt" viewBox="0 0 1001.88 497.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-19T20:02:37.879552</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 497.88 
+L 1001.88 497.88 
+L 1001.88 0 
+L 0 0 
+z
+" style="fill: #fafaf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 365.514171 113.5656 
+L 636.365829 113.5656 
+Q 644.829943 113.5656 644.829943 105.277371 
+L 644.829943 47.259771 
+Q 644.829943 38.971543 636.365829 38.971543 
+L 365.514171 38.971543 
+Q 357.050057 38.971543 357.050057 47.259771 
+L 357.050057 105.277371 
+Q 357.050057 113.5656 365.514171 113.5656 
+z
+" clip-path="url(#pee517121d8)" style="fill: #1e5c97; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 41.056457 251.702743 
+L 213.160114 251.702743 
+Q 221.624229 251.702743 221.624229 243.414514 
+L 221.624229 185.396914 
+Q 221.624229 177.108686 213.160114 177.108686 
+L 41.056457 177.108686 
+Q 32.592343 177.108686 32.592343 185.396914 
+L 32.592343 243.414514 
+Q 32.592343 251.702743 41.056457 251.702743 
+z
+" clip-path="url(#pee517121d8)" style="fill: #3f8eab; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 252.659314 251.702743 
+L 424.762971 251.702743 
+Q 433.227086 251.702743 433.227086 243.414514 
+L 433.227086 185.396914 
+Q 433.227086 177.108686 424.762971 177.108686 
+L 252.659314 177.108686 
+Q 244.1952 177.108686 244.1952 185.396914 
+L 244.1952 243.414514 
+Q 244.1952 251.702743 252.659314 251.702743 
+z
+" clip-path="url(#pee517121d8)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 464.262171 251.702743 
+L 636.365829 251.702743 
+Q 644.829943 251.702743 644.829943 243.414514 
+L 644.829943 185.396914 
+Q 644.829943 177.108686 636.365829 177.108686 
+L 464.262171 177.108686 
+Q 455.798057 177.108686 455.798057 185.396914 
+L 455.798057 243.414514 
+Q 455.798057 251.702743 464.262171 251.702743 
+z
+" clip-path="url(#pee517121d8)" style="fill: #b45309; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 675.865029 251.702743 
+L 847.968686 251.702743 
+Q 856.4328 251.702743 856.4328 243.414514 
+L 856.4328 185.396914 
+Q 856.4328 177.108686 847.968686 177.108686 
+L 675.865029 177.108686 
+Q 667.400914 177.108686 667.400914 185.396914 
+L 667.400914 243.414514 
+Q 667.400914 251.702743 675.865029 251.702743 
+z
+" clip-path="url(#pee517121d8)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 788.719886 396.746743 
+L 960.823543 396.746743 
+Q 969.287657 396.746743 969.287657 388.458514 
+L 969.287657 330.440914 
+Q 969.287657 322.152686 960.823543 322.152686 
+L 788.719886 322.152686 
+Q 780.255771 322.152686 780.255771 330.440914 
+L 780.255771 388.458514 
+Q 780.255771 396.746743 788.719886 396.746743 
+z
+" clip-path="url(#pee517121d8)" style="fill: #b45309; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 365.514171 472.722171 
+L 636.365829 472.722171 
+Q 644.829943 472.722171 644.829943 464.433943 
+L 644.829943 406.416343 
+Q 644.829943 398.128114 636.365829 398.128114 
+L 365.514171 398.128114 
+Q 357.050057 398.128114 357.050057 406.416343 
+L 357.050057 464.433943 
+Q 357.050057 472.722171 365.514171 472.722171 
+z
+" clip-path="url(#pee517121d8)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="500.94" y="63.938329" transform="rotate(-0 500.94 63.938329)">FP32 Master Weights</text>
+   </g>
+   <g id="text_2">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="500.94" y="95.783214" transform="rotate(-0 500.94 95.783214)">完整精度，定期保存</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="127.108286" y="202.065316" transform="rotate(-0 127.108286 202.065316)">FP16/BF16 Weights</text>
+   </g>
+   <g id="text_4">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="127.108286" y="233.920357" transform="rotate(-0 127.108286 233.920357)">推理用，节省 2× 显存</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="338.711143" y="202.020004" transform="rotate(-0 338.711143 202.020004)">Forward Pass</text>
+   </g>
+   <g id="text_6">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="338.711143" y="233.920357" transform="rotate(-0 338.711143 233.920357)">FP16/BF16 GEMM → Tensor Core</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="550.314" y="202.020004" transform="rotate(-0 550.314 202.020004)">Loss × scale (S=1024)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="550.314" y="233.920357" transform="rotate(-0 550.314 233.920357)">防 FP16 下溢</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="761.916857" y="202.020004" transform="rotate(-0 761.916857 202.020004)">Backward Pass</text>
+   </g>
+   <g id="text_10">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="761.916857" y="233.920357" transform="rotate(-0 761.916857 233.920357)">Gradients FP16</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="874.771714" y="347.064004" transform="rotate(-0 874.771714 347.064004)">Unscale (÷S)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="874.771714" y="378.964357" transform="rotate(-0 874.771714 378.964357)">Grads ÷ 1024</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="500.94" y="423.085526" transform="rotate(-0 500.94 423.085526)">Apply Update (FP32)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="500.94" y="455.224161" transform="rotate(-0 500.94 455.224161)">θ ← θ - lr · grad   (在 FP32 master 上更新)</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 393.204088 111.301353 
+Q 261.124568 145.336849 130.344247 179.037556 
+" style="fill: none; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 134.498156 179.929207 
+L 130.344247 179.037556 
+L 133.549913 176.249419 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_15">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="183.535714" y="145.337143" transform="rotate(-0 183.535714 145.337143)">cast</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 220.803854 214.405714 
+Q 232.910277 214.405714 243.675059 214.405714 
+" style="fill: none; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 239.875059 212.505714 
+L 243.675059 214.405714 
+L 239.875059 216.305714 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 432.406711 214.405714 
+Q 444.513134 214.405714 455.277916 214.405714 
+" style="fill: none; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 451.477916 212.505714 
+L 455.277916 214.405714 
+L 451.477916 216.305714 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 644.009568 214.405714 
+Q 656.115991 214.405714 666.880773 214.405714 
+" style="fill: none; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 663.080773 212.505714 
+L 666.880773 214.405714 
+L 663.080773 216.305714 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 874.771714 250.938621 
+Q 874.771714 286.926911 874.771714 321.57356 
+" style="fill: none; stroke: #b45309; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 876.671714 317.77356 
+L 874.771714 321.57356 
+L 872.871714 317.77356 
+z
+" style="fill: #b45309; stroke: #b45309; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 816.384402 359.833546 
+Q 712.543378 380.170184 610.018982 400.248968 
+" style="fill: none; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 614.113306 401.383214 
+L 610.018982 400.248968 
+L 613.382973 397.654057 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="726.649714" y="400.890857" transform="rotate(-0 726.649714 400.890857)">FP32 grads</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 499.694223 392.4179 
+Q 391.675868 255.84661 498.654256 120.590674 
+" style="fill: none; stroke: #c6692b; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 494.80671 122.392448 
+L 498.654256 120.590674 
+L 497.787148 124.749775 
+z
+" style="fill: #c6692b; stroke: #c6692b; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <text style="font-style: italic; font-weight: 700; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #c6692b" x="183.535714" y="331.822286" transform="rotate(-0 183.535714 331.822286)">← 写回 master</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="35.413714" y="32.318679" transform="rotate(-0 35.413714 32.318679)">Fig 3.5 | 混合精度训练：FP32 master + FP16/BF16 算力 + Loss Scaling</text>
+   </g>
+   <g id="text_19">
+    <g id="patch_16">
+     <path d="M 336.918125 84.293571 
+L 664.961875 84.293571 
+Q 667.961875 84.293571 667.961875 81.293571 
+L 667.961875 71.243571 
+Q 667.961875 68.243571 664.961875 68.243571 
+L 336.918125 68.243571 
+Q 333.918125 68.243571 333.918125 71.243571 
+L 333.918125 81.293571 
+Q 333.918125 84.293571 336.918125 84.293571 
+z
+" style="fill: #e6f4ea; stroke: #2f855a; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2f855a" x="500.94" y="79.252946" transform="rotate(-0 500.94 79.252946)">节省 2× 显存  +  2-3× 速度  (Tensor Core 加速)  +  精度损失 &lt; 0.1%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pee517121d8">
+   <rect x="7.2" y="7.2" width="987.48" height="483.48"/>
+  </clipPath>
+ </defs>
+</svg>

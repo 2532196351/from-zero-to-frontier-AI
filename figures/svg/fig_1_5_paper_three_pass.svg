@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="785.88pt" height="440.28pt" viewBox="0 0 785.88 440.28" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-19T07:13:59.159184</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 440.28 
+L 785.88 440.28 
+L 785.88 0 
+L 0 0 
+z
+" style="fill: #fafaf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 39.9879 367.824194 
+L 231.5721 367.824194 
+Q 241.8585 367.824194 241.8585 356.833742 
+L 241.8585 83.446258 
+Q 241.8585 72.455806 231.5721 72.455806 
+L 39.9879 72.455806 
+Q 29.7015 72.455806 29.7015 83.446258 
+L 29.7015 356.833742 
+Q 29.7015 367.824194 39.9879 367.824194 
+z
+" clip-path="url(#p27edc8ea1a)" style="fill: #fafaf8; stroke: #3f8eab; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 39.9879 120.539032 
+L 231.5721 120.539032 
+Q 241.8585 120.539032 241.8585 109.548581 
+L 241.8585 83.446258 
+Q 241.8585 72.455806 231.5721 72.455806 
+L 39.9879 72.455806 
+Q 29.7015 72.455806 29.7015 83.446258 
+L 29.7015 109.548581 
+Q 29.7015 120.539032 39.9879 120.539032 
+z
+" clip-path="url(#p27edc8ea1a)" style="fill: #3f8eab; stroke: #3f8eab; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 45.774 356.146839 
+L 225.786 356.146839 
+Q 230.9292 356.146839 230.9292 350.651613 
+L 230.9292 285.395806 
+Q 230.9292 279.900581 225.786 279.900581 
+L 45.774 279.900581 
+Q 40.6308 279.900581 40.6308 285.395806 
+L 40.6308 350.651613 
+Q 40.6308 356.146839 45.774 356.146839 
+z
+" clip-path="url(#p27edc8ea1a)" style="fill: #3f8eab; opacity: 0.18"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 271.4319 367.824194 
+L 463.0161 367.824194 
+Q 473.3025 367.824194 473.3025 356.833742 
+L 473.3025 83.446258 
+Q 473.3025 72.455806 463.0161 72.455806 
+L 271.4319 72.455806 
+Q 261.1455 72.455806 261.1455 83.446258 
+L 261.1455 356.833742 
+Q 261.1455 367.824194 271.4319 367.824194 
+z
+" clip-path="url(#p27edc8ea1a)" style="fill: #fafaf8; stroke: #1e5c97; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 271.4319 120.539032 
+L 463.0161 120.539032 
+Q 473.3025 120.539032 473.3025 109.548581 
+L 473.3025 83.446258 
+Q 473.3025 72.455806 463.0161 72.455806 
+L 271.4319 72.455806 
+Q 261.1455 72.455806 261.1455 83.446258 
+L 261.1455 109.548581 
+Q 261.1455 120.539032 271.4319 120.539032 
+z
+" clip-path="url(#p27edc8ea1a)" style="fill: #1e5c97; stroke: #1e5c97; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 277.218 356.146839 
+L 457.23 356.146839 
+Q 462.3732 356.146839 462.3732 350.651613 
+L 462.3732 285.395806 
+Q 462.3732 279.900581 457.23 279.900581 
+L 277.218 279.900581 
+Q 272.0748 279.900581 272.0748 285.395806 
+L 272.0748 350.651613 
+Q 272.0748 356.146839 277.218 356.146839 
+z
+" clip-path="url(#p27edc8ea1a)" style="fill: #1e5c97; opacity: 0.18"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 502.8759 367.824194 
+L 694.4601 367.824194 
+Q 704.7465 367.824194 704.7465 356.833742 
+L 704.7465 83.446258 
+Q 704.7465 72.455806 694.4601 72.455806 
+L 502.8759 72.455806 
+Q 492.5895 72.455806 492.5895 83.446258 
+L 492.5895 356.833742 
+Q 492.5895 367.824194 502.8759 367.824194 
+z
+" clip-path="url(#p27edc8ea1a)" style="fill: #fafaf8; stroke: #c6692b; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 502.8759 120.539032 
+L 694.4601 120.539032 
+Q 704.7465 120.539032 704.7465 109.548581 
+L 704.7465 83.446258 
+Q 704.7465 72.455806 694.4601 72.455806 
+L 502.8759 72.455806 
+Q 492.5895 72.455806 492.5895 83.446258 
+L 492.5895 109.548581 
+Q 492.5895 120.539032 502.8759 120.539032 
+z
+" clip-path="url(#p27edc8ea1a)" style="fill: #c6692b; stroke: #c6692b; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 508.662 356.146839 
+L 688.674 356.146839 
+Q 693.8172 356.146839 693.8172 350.651613 
+L 693.8172 285.395806 
+Q 693.8172 279.900581 688.674 279.900581 
+L 508.662 279.900581 
+Q 503.5188 279.900581 503.5188 285.395806 
+L 503.5188 350.651613 
+Q 503.5188 356.146839 508.662 356.146839 
+z
+" clip-path="url(#p27edc8ea1a)" style="fill: #c6692b; opacity: 0.18"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 240.643645 96.497419 
+Q 251.501578 96.497419 260.682461 96.497419 
+" clip-path="url(#p27edc8ea1a)" style="fill: none; stroke: #8a94a6; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 253.482461 92.897419 
+L 260.682461 96.497419 
+L 253.482461 100.097419 
+z
+" clip-path="url(#p27edc8ea1a)" style="fill: #8a94a6; stroke: #8a94a6; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 472.087645 96.497419 
+Q 482.945578 96.497419 492.126461 96.497419 
+" clip-path="url(#p27edc8ea1a)" style="fill: none; stroke: #8a94a6; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 484.926461 92.897419 
+L 492.126461 96.497419 
+L 484.926461 100.097419 
+z
+" clip-path="url(#p27edc8ea1a)" style="fill: #8a94a6; stroke: #8a94a6; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="135.78" y="98.354394" transform="rotate(-0 135.78 98.354394)">第 1 遍 · 鸟瞰</text>
+   </g>
+   <g id="text_2">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #8a94a6" x="135.78" y="129.796033" transform="rotate(-0 135.78 129.796033)">5–10 分钟</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="135.78" y="152.198343" transform="rotate(-0 135.78 152.198343)">决定要不要继续读</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="44.4882" y="186.170806" transform="rotate(-0 44.4882 186.170806)">▢ 标题 / 摘要 / 引言</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="44.4882" y="209.860857" transform="rotate(-0 44.4882 209.860857)">▢ 节标题 + 第一句</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="44.4882" y="233.90247" transform="rotate(-0 44.4882 233.90247)">▢ 图与图注（只看图）</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="44.4882" y="257.944083" transform="rotate(-0 44.4882 257.944083)">▢ 结论段 + 参考文献是否熟悉</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #3f8eab" x="135.78" y="302.895646" transform="rotate(-0 135.78 302.895646)">本遍的产出</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(115.609766 321.344485)">5C 判断：</text>
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(91.516914 331.035017)">Category / Context /</text>
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(73.055312 340.640548)">Correctness / Contributions /</text>
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(122.277617 350.331079)">Clarity</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="367.224" y="98.354394" transform="rotate(-0 367.224 98.354394)">第 2 遍 · 提炼</text>
+   </g>
+   <g id="text_11">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #8a94a6" x="367.224" y="129.796033" transform="rotate(-0 367.224 129.796033)">约 1 小时</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="367.224" y="152.198343" transform="rotate(-0 367.224 152.198343)">把握全部论点与证据链</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="275.9322" y="186.170806" transform="rotate(-0 275.9322 186.170806)">▢ 认真看每张图 / 表 / 公式</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="275.9322" y="209.860857" transform="rotate(-0 275.9322 209.860857)">▢ 记笔记：方法、损失、对比</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="275.9322" y="233.90247" transform="rotate(-0 275.9322 233.90247)">▢ 标记不懂的术语</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="275.9322" y="258.295645" transform="rotate(-0 275.9322 258.295645)">▢ 翻阅引用 [1]–[N] 的来源</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1e5c97" x="367.224" y="302.895646" transform="rotate(-0 367.224 302.895646)">本遍的产出</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(319.101383 325.96211)">能用 5 句话向同行解释：</text>
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(328.604117 335.82636)">问题 / 假设 / 方法 /</text>
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(345.379 345.771892)">实验 / 局限</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="598.668" y="98.354394" transform="rotate(-0 598.668 98.354394)">第 3 遍 · 复现</text>
+   </g>
+   <g id="text_20">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #8a94a6" x="598.668" y="129.796033" transform="rotate(-0 598.668 129.796033)">4–8 小时</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="598.668" y="152.198343" transform="rotate(-0 598.668 152.198343)">把论文 "重做一遍"</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="507.3762" y="185.819244" transform="rotate(-0 507.3762 185.819244)">▢ 重新推导关键公式</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="507.3762" y="209.860857" transform="rotate(-0 507.3762 209.860857)">▢ 在脑海里跑一遍实验</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="507.3762" y="233.984032" transform="rotate(-0 507.3762 233.984032)">▢ 想象 "如果我是作者，下一步做什么"</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="507.3762" y="258.295645" transform="rotate(-0 507.3762 258.295645)">▢ 尝试复现 / 跑公开代码</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #c6692b" x="598.668" y="302.895646" transform="rotate(-0 598.668 302.895646)">本遍的产出</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(563.300031 326.319907)">能挑战论文 + 提出</text>
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(559.092531 335.867001)">3 个改进方向 + 找出</text>
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(564.668 345.414095)">潜在的反例与漏洞</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="32.916" y="28.732863" transform="rotate(-0 32.916 28.732863)">Fig 1.5 | 论文阅读的三遍法（Keshav 2007，适配 AI 论文）</text>
+   </g>
+   <g id="text_29">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="32.916" y="50.012147" transform="rotate(-0 32.916 50.012147)">适用于本书所有标 [n] 的引用文献。前两遍是必修；第三遍只对你要在其上做研究的论文才做。</text>
+   </g>
+   <g id="text_30">
+    <g id="patch_13">
+     <path d="M 236.020039 417.972705 
+L 549.859961 417.972705 
+Q 553.659961 417.972705 553.659961 414.172705 
+L 553.659961 394.287424 
+Q 553.659961 390.487424 549.859961 390.487424 
+L 236.020039 390.487424 
+Q 232.220039 390.487424 232.220039 394.287424 
+L 232.220039 414.172705 
+Q 232.220039 417.972705 236.020039 417.972705 
+z
+" style="fill: #e6f4ea; stroke: #2f855a; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #2f855a" transform="translate(236.538086 401.56383)">一周读 5 篇第 1 遍 + 1 篇第 2 遍，比一年只啃 1 篇第 3 遍涨知识更快。</text>
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #2f855a" transform="translate(236.020039 412.234111)">决定深读的标准：本论文的核心 idea 对你接下来 3 个月要做的事有用吗？</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p27edc8ea1a">
+   <rect x="7.2" y="7.2" width="771.48" height="425.88"/>
+  </clipPath>
+ </defs>
+</svg>

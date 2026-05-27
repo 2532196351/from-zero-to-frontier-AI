@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1073.88pt" height="408.06pt" viewBox="0 0 1073.88 408.06" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-20T03:33:26.033694</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 408.06 
+L 1073.88 408.06 
+L 1073.88 0 
+L 0 0 
+z
+" style="fill: #fafaf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="180.36" y="147.099107" transform="rotate(-0 180.36 147.099107)">Q: 法国首都?</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="111.096" y="193.237451" transform="rotate(-0 111.096 193.237451)">Sample 1:</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2f855a" x="180.36" y="193.237451" transform="rotate(-0 180.36 193.237451)">Paris</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="266.94" y="193.237451" transform="rotate(-0 266.94 193.237451)">prob=0.85</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="111.096" y="220.920458" transform="rotate(-0 111.096 220.920458)">Sample 2:</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2f855a" x="180.36" y="220.920458" transform="rotate(-0 180.36 220.920458)">Paris</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="266.94" y="220.920458" transform="rotate(-0 266.94 220.920458)">prob=0.82</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="111.096" y="248.603464" transform="rotate(-0 111.096 248.603464)">Sample 3:</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2f855a" x="180.36" y="248.603464" transform="rotate(-0 180.36 248.603464)">Paris</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="266.94" y="248.603464" transform="rotate(-0 266.94 248.603464)">prob=0.78</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="111.096" y="276.286471" transform="rotate(-0 111.096 276.286471)">Sample 4:</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2f855a" x="180.36" y="276.286471" transform="rotate(-0 180.36 276.286471)">Paris</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="266.94" y="276.286471" transform="rotate(-0 266.94 276.286471)">prob=0.81</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="111.096" y="303.969477" transform="rotate(-0 111.096 303.969477)">Sample 5:</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #b45309" x="180.36" y="303.969477" transform="rotate(-0 180.36 303.969477)">Marseille</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="266.94" y="303.969477" transform="rotate(-0 266.94 303.969477)">prob=0.40</text>
+   </g>
+   <g id="text_17">
+    <g id="patch_2">
+     <path d="M 113.113125 368.485887 
+L 247.606875 368.485887 
+Q 250.306875 368.485887 250.306875 365.785887 
+L 250.306875 346.505637 
+Q 250.306875 343.805637 247.606875 343.805637 
+L 113.113125 343.805637 
+Q 110.413125 343.805637 110.413125 346.505637 
+L 110.413125 365.785887 
+Q 110.413125 368.485887 113.113125 368.485887 
+z
+" style="fill: #e6f4ea; stroke: #2f855a; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(113.113125 353.840637)">✓ 一致 (4/5 → Paris) → 高置信</text>
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(121.864922 363.949325)">⚠ 不一致 → 标记为可能幻觉</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e5c97" transform="translate(125.773359 58.192466)">(a) Self-Consistency</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1e5c97" transform="translate(125.778516 71.891591)">Sampling K 次取众数</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 383.17392 172.013813 
+L 690.70608 172.013813 
+Q 694.16928 172.013813 694.16928 167.399979 
+L 694.16928 126.798236 
+Q 694.16928 122.184401 690.70608 122.184401 
+L 383.17392 122.184401 
+Q 379.71072 122.184401 379.71072 126.798236 
+L 379.71072 167.399979 
+Q 379.71072 172.013813 383.17392 172.013813 
+z
+" clip-path="url(#p78632e4229)" style="fill: #3f8eab; opacity: 0.92; stroke: #1f2933; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 383.17392 264.290501 
+L 690.70608 264.290501 
+Q 694.16928 264.290501 694.16928 259.676667 
+L 694.16928 219.074924 
+Q 694.16928 214.46109 690.70608 214.46109 
+L 383.17392 214.46109 
+Q 379.71072 214.46109 379.71072 219.074924 
+L 379.71072 259.676667 
+Q 379.71072 264.290501 383.17392 264.290501 
+z
+" clip-path="url(#p78632e4229)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="536.94" y="149.768013" transform="rotate(-0 536.94 149.768013)">LLM 输出: "爱因斯坦 1925 年获诺贝尔奖"</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 536.94 172.170499 
+Q 536.94 193.237794 536.94 213.187055 
+" style="fill: none; stroke: #1f2933; stroke-linecap: round"/>
+    <path d="M 538.84 209.387055 
+L 536.94 213.187055 
+L 535.04 209.387055 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-linecap: round"/>
+   </g>
+   <g id="text_20">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #8a94a6" x="536.94" y="193.237451" transform="rotate(-0 536.94 193.237451)">检索 + 校验</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="536.94" y="242.4106" transform="rotate(-0 536.94 242.4106)">Wikipedia: "爱因斯坦 1921 年获诺贝尔奖"</text>
+   </g>
+   <g id="text_22">
+    <text style="font-style: italic; font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #b45309" transform="translate(475.034531 311.19294)">❌ 不一致 (1925 vs 1921)</text>
+    <text style="font-style: italic; font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #b45309" transform="translate(483.665781 322.424815)">→ 触发幻觉警告 + 修正</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #c6692b" transform="translate(470.991563 59.536528)">(b) Retrieval Verification</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #c6692b" transform="translate(482.512344 71.891591)">用 RAG 校验生成内容</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_6">
+    <path d="M 789.624 156.326776 
+L 966.2472 156.326776 
+L 966.2472 133.257604 
+L 789.624 133.257604 
+z
+" clip-path="url(#pbb59f4d4b2)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 789.624 202.46512 
+L 802.09152 202.46512 
+L 802.09152 179.395948 
+L 789.624 179.395948 
+z
+" clip-path="url(#pbb59f4d4b2)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 789.624 248.603464 
+L 797.93568 248.603464 
+L 797.93568 225.534292 
+L 789.624 225.534292 
+z
+" clip-path="url(#pbb59f4d4b2)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 789.624 294.741808 
+L 795.85776 294.741808 
+L 795.85776 271.672636 
+L 789.624 271.672636 
+z
+" clip-path="url(#pbb59f4d4b2)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 789.624 340.880153 
+L 793.77984 340.880153 
+L 793.77984 317.810981 
+L 789.624 317.810981 
+z
+" clip-path="url(#pbb59f4d4b2)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #1f2933" x="779.2344" y="147.320627" transform="rotate(-0 779.2344 147.320627)">Paris</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="969.7104" y="147.03969" transform="rotate(-0 969.7104 147.03969)">0.85</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #1f2933" x="779.2344" y="193.428034" transform="rotate(-0 779.2344 193.428034)">Lyon</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="805.55472" y="193.178034" transform="rotate(-0 805.55472 193.178034)">0.06</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #1f2933" x="779.2344" y="239.597316" transform="rotate(-0 779.2344 239.597316)">Nice</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="801.39888" y="239.316378" transform="rotate(-0 801.39888 239.316378)">0.04</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #1f2933" x="779.2344" y="285.73566" transform="rotate(-0 779.2344 285.73566)">Rome</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="799.32096" y="285.454722" transform="rotate(-0 799.32096 285.454722)">0.03</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #1f2933" x="779.2344" y="331.874004" transform="rotate(-0 779.2344 331.874004)">London</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="797.24304" y="331.593067" transform="rotate(-0 797.24304 331.593067)">0.02</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="893.52" y="100.960763" transform="rotate(-0 893.52 100.960763)">Top-5 token 概率</text>
+   </g>
+   <g id="text_35">
+    <g id="patch_11">
+     <path d="M 836.528203 373.099722 
+L 950.511797 373.099722 
+Q 953.211797 373.099722 953.211797 370.399722 
+L 953.211797 350.841034 
+Q 953.211797 348.141034 950.511797 348.141034 
+L 836.528203 348.141034 
+Q 833.828203 348.141034 833.828203 350.841034 
+L 833.828203 370.399722 
+Q 833.828203 373.099722 836.528203 373.099722 
+z
+" style="fill: #e6f4ea; stroke: #2f855a; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(842.814141 358.454472)">Top-1 概率 ↑ → 高置信</text>
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(836.528203 368.563159)">熵 ↑ → 不确定 → 可能幻觉</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #c6692b" transform="translate(852.936875 59.460903)">(c) Uncertainty</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #c6692b" transform="translate(837.641719 71.891591)">模型 confidence 估计</text>
+   </g>
+  </g>
+  <g id="text_37">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="536.94" y="17.495625" transform="rotate(-0 536.94 17.495625)">Fig 15.3 | 幻觉检测三种主流方法：实际中常组合使用</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p78632e4229">
+   <rect x="363.78" y="77.891591" width="346.32" height="322.968409"/>
+  </clipPath>
+  <clipPath id="pbb59f4d4b2">
+   <rect x="720.36" y="77.891591" width="346.32" height="322.968409"/>
+  </clipPath>
+ </defs>
+</svg>

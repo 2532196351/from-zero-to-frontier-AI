@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1001.88pt" height="533.88pt" viewBox="0 0 1001.88 533.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-20T03:49:14.969404</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 533.88 
+L 1001.88 533.88 
+L 1001.88 0 
+L 0 0 
+z
+" style="fill: #fafaf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.056457 217.76256 
+L 495.297257 217.76256 
+Q 503.761371 217.76256 503.761371 209.45088 
+L 503.761371 40.44672 
+Q 503.761371 32.13504 495.297257 32.13504 
+L 41.056457 32.13504 
+Q 32.592343 32.13504 32.592343 40.44672 
+L 32.592343 209.45088 
+Q 32.592343 217.76256 41.056457 217.76256 
+z
+" clip-path="url(#p455cc8efec)" style="fill: #1e5c97; opacity: 0.18; stroke: #1e5c97; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 534.796457 217.76256 
+L 989.037257 217.76256 
+Q 997.501371 217.76256 997.501371 209.45088 
+L 997.501371 40.44672 
+Q 997.501371 32.13504 989.037257 32.13504 
+L 534.796457 32.13504 
+Q 526.332343 32.13504 526.332343 40.44672 
+L 526.332343 209.45088 
+Q 526.332343 217.76256 534.796457 217.76256 
+z
+" clip-path="url(#p455cc8efec)" style="fill: #3f8eab; opacity: 0.18; stroke: #3f8eab; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 41.056457 446.33376 
+L 495.297257 446.33376 
+Q 503.761371 446.33376 503.761371 438.02208 
+L 503.761371 269.01792 
+Q 503.761371 260.70624 495.297257 260.70624 
+L 41.056457 260.70624 
+Q 32.592343 260.70624 32.592343 269.01792 
+L 32.592343 438.02208 
+Q 32.592343 446.33376 41.056457 446.33376 
+z
+" clip-path="url(#p455cc8efec)" style="fill: #c6692b; opacity: 0.18; stroke: #c6692b; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 534.796457 446.33376 
+L 989.037257 446.33376 
+Q 997.501371 446.33376 997.501371 438.02208 
+L 997.501371 269.01792 
+Q 997.501371 260.70624 989.037257 260.70624 
+L 534.796457 260.70624 
+Q 526.332343 260.70624 526.332343 269.01792 
+L 526.332343 438.02208 
+Q 526.332343 446.33376 534.796457 446.33376 
+z
+" clip-path="url(#p455cc8efec)" style="fill: #2f855a; opacity: 0.18; stroke: #2f855a; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1e5c97" x="56.574" y="66.024637" transform="rotate(-0 56.574 66.024637)">EU European Union</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="56.574" y="97.2432" transform="rotate(-0 56.574 97.2432)">框架：</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="134.161714" y="97.2432" transform="rotate(-0 134.161714 97.2432)">EU AI Act (2024)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="56.574" y="128.412" transform="rotate(-0 56.574 128.412)">路径：</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="134.161714" y="128.412" transform="rotate(-0 134.161714 128.412)">Risk-based</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="56.574" y="159.5808" transform="rotate(-0 56.574 159.5808)">关键：</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="134.161714" y="159.5808" transform="rotate(-0 134.161714 159.5808)">禁止 + 高风险 + 透明义务</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="56.574" y="190.7496" transform="rotate(-0 56.574 190.7496)">严格度：</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="134.161714" y="190.7496" transform="rotate(-0 134.161714 190.7496)">★★★★★ 最严</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #3f8eab" x="550.314" y="65.98245" transform="rotate(-0 550.314 65.98245)">US United States</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="550.314" y="97.2432" transform="rotate(-0 550.314 97.2432)">框架：</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="627.901714" y="97.2432" transform="rotate(-0 627.901714 97.2432)">NIST AI RMF + 各州法案</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="550.314" y="128.412" transform="rotate(-0 550.314 128.412)">路径：</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="627.901714" y="128.412" transform="rotate(-0 627.901714 128.412)">行业自律 + 部分立法</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="550.314" y="159.5808" transform="rotate(-0 550.314 159.5808)">关键：</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="627.901714" y="159.5808" transform="rotate(-0 627.901714 159.5808)">加州 SB-1047、Exec Order 14110</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="550.314" y="190.7496" transform="rotate(-0 550.314 190.7496)">严格度：</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="627.901714" y="190.7496" transform="rotate(-0 627.901714 190.7496)">★★★ 中</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #c6692b" x="56.574" y="294.55365" transform="rotate(-0 56.574 294.55365)">CN China</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="56.574" y="325.8144" transform="rotate(-0 56.574 325.8144)">框架：</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="134.161714" y="325.8144" transform="rotate(-0 134.161714 325.8144)">生成式 AI 管理办法 (2023)</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="56.574" y="356.9832" transform="rotate(-0 56.574 356.9832)">路径：</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="134.161714" y="356.9832" transform="rotate(-0 134.161714 356.9832)">许可证 + 内容审查</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="56.574" y="388.152" transform="rotate(-0 56.574 388.152)">关键：</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="134.161714" y="388.152" transform="rotate(-0 134.161714 388.152)">算法备案、合成内容标识</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="56.574" y="419.3208" transform="rotate(-0 56.574 419.3208)">严格度：</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="134.161714" y="419.3208" transform="rotate(-0 134.161714 419.3208)">★★★★ 严</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2f855a" x="550.314" y="294.55365" transform="rotate(-0 550.314 294.55365)">UK UK</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="550.314" y="325.8144" transform="rotate(-0 550.314 325.8144)">框架：</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="627.901714" y="325.8144" transform="rotate(-0 627.901714 325.8144)">Pro-innovation framework</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="550.314" y="356.9832" transform="rotate(-0 550.314 356.9832)">路径：</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="627.901714" y="356.9832" transform="rotate(-0 627.901714 356.9832)">部门监管，统一原则</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="550.314" y="388.152" transform="rotate(-0 550.314 388.152)">关键：</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="627.901714" y="388.152" transform="rotate(-0 627.901714 388.152)">AISI 评测，无新立法</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="550.314" y="419.3208" transform="rotate(-0 550.314 419.3208)">严格度：</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="627.901714" y="419.3208" transform="rotate(-0 627.901714 419.3208)">★★ 宽松</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="35.413714" y="25.47045" transform="rotate(-0 35.413714 25.47045)">Fig 15.5 | 全球 AI 监管：四国路径分化，多管辖合规是企业必修课</text>
+   </g>
+   <g id="text_38">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="35.413714" y="43.356606" transform="rotate(-0 35.413714 43.356606)">做跨境 AI 产品 (如 NEXUS 国际化) 必须同时合规 4 套规则——这是当代 AI 工程师的新挑战。</text>
+   </g>
+   <g id="text_39">
+    <g id="patch_6">
+     <path d="M 282.22125 497.088625 
+L 719.65875 497.088625 
+Q 722.65875 497.088625 722.65875 494.088625 
+L 722.65875 483.698 
+Q 722.65875 480.698 719.65875 480.698 
+L 282.22125 480.698 
+Q 279.22125 480.698 279.22125 483.698 
+L 279.22125 494.088625 
+Q 279.22125 497.088625 282.22125 497.088625 
+z
+" style="fill: #e6f4ea; stroke: #2f855a; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-style: italic; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="500.94" y="492.048" transform="rotate(-0 500.94 492.048)">▎共同趋势：高风险场景 (医疗 / 司法 / 招聘) 都需 → 算法透明 / 偏见审计 / 用户告知 / 申诉机制</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p455cc8efec">
+   <rect x="7.2" y="7.2" width="987.48" height="519.48"/>
+  </clipPath>
+ </defs>
+</svg>

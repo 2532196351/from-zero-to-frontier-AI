@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1001.88pt" height="532.511182pt" viewBox="0 0 1001.88 532.511182" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-19T20:40:47.475544</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 532.511182 
+L 1001.88 532.511182 
+L 1001.88 0 
+L 0 0 
+z
+" style="fill: #fafaf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 42.467143 145.362982 
+L 169.428857 145.362982 
+L 169.428857 76.281491 
+L 42.467143 76.281491 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #3f8eab; opacity: 0.7; stroke: #1f2933; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 53.047286 155.725205 
+L 180.009 155.725205 
+L 180.009 86.643715 
+L 53.047286 86.643715 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #3f8eab; opacity: 0.7; stroke: #1f2933; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 63.627429 166.087429 
+L 190.589143 166.087429 
+L 190.589143 97.005938 
+L 63.627429 97.005938 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #3f8eab; opacity: 0.7; stroke: #1f2933; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 74.207571 176.449653 
+L 201.169286 176.449653 
+L 201.169286 107.368162 
+L 74.207571 107.368162 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #3f8eab; opacity: 0.7; stroke: #1f2933; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 324.604286 138.454833 
+L 352.818 138.454833 
+L 352.818 97.005938 
+L 324.604286 97.005938 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 356.344714 138.454833 
+L 384.558429 138.454833 
+L 384.558429 97.005938 
+L 356.344714 97.005938 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 388.085143 138.454833 
+L 416.298857 138.454833 
+L 416.298857 97.005938 
+L 388.085143 97.005938 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 419.825571 138.454833 
+L 448.039286 138.454833 
+L 448.039286 97.005938 
+L 419.825571 97.005938 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 451.566 138.454833 
+L 479.779714 138.454833 
+L 479.779714 97.005938 
+L 451.566 97.005938 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 483.306429 138.454833 
+L 511.520143 138.454833 
+L 511.520143 97.005938 
+L 483.306429 97.005938 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 515.046857 138.454833 
+L 543.260571 138.454833 
+L 543.260571 97.005938 
+L 515.046857 97.005938 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 546.787286 138.454833 
+L 575.001 138.454833 
+L 575.001 97.005938 
+L 546.787286 97.005938 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 578.527714 138.454833 
+L 606.741429 138.454833 
+L 606.741429 97.005938 
+L 578.527714 97.005938 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 610.268143 138.454833 
+L 638.481857 138.454833 
+L 638.481857 97.005938 
+L 610.268143 97.005938 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 642.008571 138.454833 
+L 670.222286 138.454833 
+L 670.222286 97.005938 
+L 642.008571 97.005938 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 673.749 138.454833 
+L 701.962714 138.454833 
+L 701.962714 97.005938 
+L 673.749 97.005938 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 331.657714 356.061529 
+L 670.222286 356.061529 
+Q 680.802429 356.061529 680.802429 345.699305 
+L 680.802429 235.16892 
+Q 680.802429 224.806696 670.222286 224.806696 
+L 331.657714 224.806696 
+Q 321.077571 224.806696 321.077571 235.16892 
+L 321.077571 345.699305 
+Q 321.077571 356.061529 331.657714 356.061529 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 46.6992 355.370714 
+L 214.5708 355.370714 
+Q 221.624229 355.370714 221.624229 348.462565 
+L 221.624229 287.670853 
+Q 221.624229 280.762704 214.5708 280.762704 
+L 46.6992 280.762704 
+Q 39.645771 280.762704 39.645771 287.670853 
+L 39.645771 348.462565 
+Q 39.645771 355.370714 46.6992 355.370714 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #7a6f9b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 752.042057 355.370714 
+L 919.913657 355.370714 
+Q 926.967086 355.370714 926.967086 348.462565 
+L 926.967086 287.670853 
+Q 926.967086 280.762704 919.913657 280.762704 
+L 752.042057 280.762704 
+Q 744.988629 280.762704 744.988629 287.670853 
+L 744.988629 348.462565 
+Q 744.988629 355.370714 752.042057 355.370714 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #2f855a; opacity: 0.92; stroke: #1f2933; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 293.5692 500.441845 
+L 708.3108 500.441845 
+Q 715.364229 500.441845 715.364229 493.533696 
+L 715.364229 439.650133 
+Q 715.364229 432.741984 708.3108 432.741984 
+L 293.5692 432.741984 
+Q 286.515771 432.741984 286.515771 439.650133 
+L 286.515771 493.533696 
+Q 286.515771 500.441845 293.5692 500.441845 
+z
+" clip-path="url(#p244101cbd3)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="35.413714" y="55.557044" transform="rotate(-0 35.413714 55.557044)">Step 1: 视频切成 spacetime patches (4D)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="121.818214" y="68.307236" transform="rotate(-0 121.818214 68.307236)">T frames</text>
+   </g>
+   <g id="patch_22">
+    <path d="M 220.801486 110.822236 
+Q 271.703442 110.822236 321.263757 110.822236 
+" style="fill: none; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 317.463757 108.922236 
+L 321.263757 110.822236 
+L 317.463757 112.722236 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(255.562204 73.642546)">patch +</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(258.043806 83.18964)">flatten</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1e5c97" x="515.046857" y="76.281491" transform="rotate(-0 515.046857 76.281491)">Sequence of (t, h, w) patches</text>
+   </g>
+   <g id="text_5">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="747.81" y="120.415854" transform="rotate(-0 747.81 120.415854)">... 数十万 patches</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="35.413714" y="200.628175" transform="rotate(-0 35.413714 200.628175)">Step 2: 用 Transformer 做扩散 (Diffusion Transformer, DiT)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="500.94" y="266.172766" transform="rotate(-0 500.94 266.172766)">DiT (Diffusion Transformer)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(417.177148 301.725645)">Self-attention 跨所有 spacetime patches</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(418.839297 312.130177)">+ AdaLN-Zero 注入 timestep 和文本条件</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(91.399219 315.509865)">Noisy patches z_t</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(95.500547 325.680428)">+ text condition</text>
+   </g>
+   <g id="patch_23">
+    <path d="M 220.73691 317.561584 
+Q 271.70223 304.250761 321.369452 291.278968 
+" style="fill: none; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 317.212654 290.400883 
+L 321.369452 291.278968 
+L 318.172905 294.077555 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(801.297623 315.444897)">Predicted noise</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(800.108638 325.683522)">(or velocity, FM)</text>
+   </g>
+   <g id="patch_24">
+    <path d="M 679.277572 290.434113 
+Q 712.541985 290.434113 744.464756 290.434113 
+" style="fill: none; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 740.664756 288.534113 
+L 744.464756 290.434113 
+L 740.664756 292.334113 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="35.413714" y="414.780796" transform="rotate(-0 35.413714 414.780796)">Step 3: 反复迭代 → 高分辨率视频</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="500.94" y="469.791915" transform="rotate(-0 500.94 469.791915)">采样 ~50 步 → 解码 → 1080p / 60s 视频</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="35.413714" y="18.507548" transform="rotate(-0 35.413714 18.507548)">Fig 11.5 | Sora 架构：Spacetime patches + DiT + Flow Matching</text>
+   </g>
+   <g id="text_14">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="35.413714" y="39.904183" transform="rotate(-0 35.413714 39.904183)">把 ViT 的 patch 思想推广到时空 4D，让视频生成走向 LLM 风格的 "统一 token 表示"。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p244101cbd3">
+   <rect x="7.2" y="7.2" width="987.48" height="518.111182"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1001.88pt" height="444.78pt" viewBox="0 0 1001.88 444.78" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-20T03:29:14.194676</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 444.78 
+L 1001.88 444.78 
+L 1001.88 0 
+L 0 0 
+z
+" style="fill: #fafaf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 60.9471 230.117966 
+L 178.2135 230.117966 
+Q 185.54265 230.117966 185.54265 223.124864 
+L 185.54265 157.855909 
+Q 185.54265 150.862807 178.2135 150.862807 
+L 60.9471 150.862807 
+Q 53.61795 150.862807 53.61795 157.855909 
+L 53.61795 223.124864 
+Q 53.61795 230.117966 60.9471 230.117966 
+z
+" clip-path="url(#p585dfea9c1)" style="fill: #1e5c97; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 324.7965 230.117966 
+L 442.0629 230.117966 
+Q 449.39205 230.117966 449.39205 223.124864 
+L 449.39205 157.855909 
+Q 449.39205 150.862807 442.0629 150.862807 
+L 324.7965 150.862807 
+Q 317.46735 150.862807 317.46735 157.855909 
+L 317.46735 223.124864 
+Q 317.46735 230.117966 324.7965 230.117966 
+z
+" clip-path="url(#p585dfea9c1)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="119.5803" y="184.5075" transform="rotate(-0 119.5803 184.5075)">Agent</text>
+   </g>
+   <g id="text_2">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="119.5803" y="207.217841" transform="rotate(-0 119.5803 207.217841)">策略 π(a|s)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="383.4297" y="184.5375" transform="rotate(-0 383.4297 184.5375)">Environment</text>
+   </g>
+   <g id="text_4">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="383.4297" y="207.187958" transform="rotate(-0 383.4297 207.187958)">转移 P(s'|s,a)</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 185.099489 176.504182 
+Q 251.503161 176.504182 316.453388 176.504182 
+" style="fill: none; stroke: #1f2933; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 312.653388 174.604182 
+L 316.453388 176.504182 
+L 312.653388 178.404182 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="251.505" y="157.855909" transform="rotate(-0 251.505 157.855909)">action a_t</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 317.910511 204.476591 
+Q 251.506839 204.476591 186.556612 204.476591 
+" style="fill: none; stroke: #1f2933; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 190.356612 206.376591 
+L 186.556612 204.476591 
+L 190.356612 202.576591 
+z
+" style="fill: #1f2933; stroke: #1f2933; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="251.505" y="227.786932" transform="rotate(-0 251.505 227.786932)">state s_{t+1}, reward r_{t+1}</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #c6692b" x="31.6305" y="279.069682" transform="rotate(-0 31.6305 279.069682)">S</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="134.2386" y="279.069682" transform="rotate(-0 134.2386 279.069682)">状态集合 (state space)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #c6692b" x="31.6305" y="304.711057" transform="rotate(-0 31.6305 304.711057)">A</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="134.2386" y="304.711057" transform="rotate(-0 134.2386 304.711057)">动作集合 (action space)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #c6692b" x="31.6305" y="330.352432" transform="rotate(-0 31.6305 330.352432)">P(s'|s,a)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="134.2386" y="330.352432" transform="rotate(-0 134.2386 330.352432)">状态转移概率</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #c6692b" x="31.6305" y="355.993807" transform="rotate(-0 31.6305 355.993807)">R(s,a)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="134.2386" y="355.993807" transform="rotate(-0 134.2386 355.993807)">奖励函数</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #c6692b" x="31.6305" y="381.635182" transform="rotate(-0 31.6305 381.635182)">γ ∈ [0,1]</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="134.2386" y="381.635182" transform="rotate(-0 134.2386 381.635182)">折扣因子</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="251.505" y="58.614545" transform="rotate(-0 251.505 58.614545)">(a) MDP 五元组 (S, A, P, R, γ)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_6">
+    <path d="M 534.40938 183.031077 
+L 722.03562 183.031077 
+Q 727.89894 183.031077 727.89894 177.436595 
+L 727.89894 114.964882 
+Q 727.89894 109.3704 722.03562 109.3704 
+L 534.40938 109.3704 
+Q 528.54606 109.3704 528.54606 114.964882 
+L 528.54606 177.436595 
+Q 528.54606 183.031077 534.40938 183.031077 
+z
+" clip-path="url(#pe3a2ba744c)" style="fill: #3f8eab; opacity: 0.92; stroke: #1f2933; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 778.71438 183.031077 
+L 966.34062 183.031077 
+Q 972.20394 183.031077 972.20394 177.436595 
+L 972.20394 114.964882 
+Q 972.20394 109.3704 966.34062 109.3704 
+L 778.71438 109.3704 
+Q 772.85106 109.3704 772.85106 114.964882 
+L 772.85106 177.436595 
+Q 772.85106 183.031077 778.71438 183.031077 
+z
+" clip-path="url(#pe3a2ba744c)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 656.56188 299.582782 
+L 844.18812 299.582782 
+Q 850.05144 299.582782 850.05144 293.9883 
+L 850.05144 231.516586 
+Q 850.05144 225.922105 844.18812 225.922105 
+L 656.56188 225.922105 
+Q 650.69856 225.922105 650.69856 231.516586 
+L 650.69856 293.9883 
+Q 650.69856 299.582782 656.56188 299.582782 
+z
+" clip-path="url(#pe3a2ba744c)" style="fill: #2f855a; opacity: 0.92; stroke: #1f2933; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="628.2225" y="125.221432" transform="rotate(-0 628.2225 125.221432)">V^π(s)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(572.16168 146.146195)">状态价值 = 从 s 开始按 π 走</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(594.2225 155.693288)">期望累积折扣奖励</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="872.5275" y="125.221432" transform="rotate(-0 872.5275 125.221432)">Q^π(s, a)</text>
+   </g>
+   <g id="text_21">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(826.77293 146.146195)">动作价值 = 在 s 做 a 后</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(835.697266 155.693288)">按 π 走的期望累积</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="750.375" y="241.773136" transform="rotate(-0 750.375 241.773136)">A^π(s, a) = Q − V</text>
+   </g>
+   <g id="text_23">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(699.792031 267.7086)">Advantage: 比平均好多少</text>
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(721.471016 277.298194)">(PPO/A3C 用)</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 630.090127 181.879048 
+Q 689.298344 204.476436 747.462018 226.675164 
+" style="fill: none; stroke: #8a94a6; stroke-linecap: round"/>
+    <path d="M 744.589288 223.545081 
+L 747.462018 226.675164 
+L 743.234313 227.095298 
+z
+" style="fill: #8a94a6; stroke: #8a94a6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 870.659873 181.879048 
+Q 811.451656 204.476436 753.287982 226.675164 
+" style="fill: none; stroke: #8a94a6; stroke-linecap: round"/>
+    <path d="M 757.515687 227.095298 
+L 753.287982 226.675164 
+L 756.160712 223.545081 
+z
+" style="fill: #8a94a6; stroke: #8a94a6; stroke-linecap: round"/>
+   </g>
+   <g id="text_24">
+    <g id="patch_11">
+     <path d="M 615.650156 372.941634 
+L 885.099844 372.941634 
+Q 888.249844 372.941634 888.249844 369.791634 
+L 888.249844 359.480305 
+Q 888.249844 356.330305 885.099844 356.330305 
+L 615.650156 356.330305 
+Q 612.500156 356.330305 612.500156 359.480305 
+L 612.500156 369.791634 
+Q 612.500156 372.941634 615.650156 372.941634 
+z
+" style="fill: #f4ece0; stroke: #1f2933; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="750.375" y="367.648977" transform="rotate(-0 750.375 367.648977)">Bellman: V(s) = max_a [ R(s,a) + γ Σ P(s'|s,a) V(s') ]</text>
+   </g>
+   <g id="text_25">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #8a94a6" x="750.375" y="414.269659" transform="rotate(-0 750.375 414.269659)">递归关系 → 动态规划求解 (值迭代/策略迭代)</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="750.375" y="58.614545" transform="rotate(-0 750.375 58.614545)">(b) 三种价值函数：V, Q, A</text>
+   </g>
+  </g>
+  <g id="text_27">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="500.94" y="17.38875" transform="rotate(-0 500.94 17.38875)">Fig 13.1 | MDP + Bellman 方程是所有 RL 算法的数学起点</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p585dfea9c1">
+   <rect x="7.2" y="64.614545" width="488.61" height="372.965455"/>
+  </clipPath>
+  <clipPath id="pe3a2ba744c">
+   <rect x="506.07" y="64.614545" width="488.61" height="372.965455"/>
+  </clipPath>
+ </defs>
+</svg>

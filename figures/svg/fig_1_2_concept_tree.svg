@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="735.126738pt" height="438.356905pt" viewBox="0 0 735.126738 438.356905" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-19T07:16:34.139737</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 438.356905 
+L 735.126738 438.356905 
+L 735.126738 0 
+L 0 0 
+z
+" style="fill: #fafaf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 193.741038 388.761214 
+C 238.714912 388.761214 281.852828 370.892905 313.654159 339.091573 
+C 345.45549 307.290242 363.3238 264.152326 363.3238 219.178452 
+C 363.3238 174.204578 345.45549 131.066663 313.654159 99.265331 
+C 281.852828 67.464 238.714912 49.59569 193.741038 49.59569 
+C 148.767164 49.59569 105.629249 67.464 73.827917 99.265331 
+C 42.026586 131.066663 24.158276 174.204578 24.158276 219.178452 
+C 24.158276 264.152326 42.026586 307.290242 73.827917 339.091573 
+C 105.629249 370.892905 148.767164 388.761214 193.741038 388.761214 
+z
+" clip-path="url(#p75aae78b8d)" style="fill: #d5dce6; opacity: 0.85; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 193.741038 359.084231 
+C 230.844484 359.084231 266.433264 344.342875 292.669363 318.106777 
+C 318.905461 291.870679 333.646817 256.281899 333.646817 219.178452 
+C 333.646817 182.075006 318.905461 146.486226 292.669363 120.250128 
+C 266.433264 94.014029 230.844484 79.272674 193.741038 79.272674 
+C 156.637592 79.272674 121.048812 94.014029 94.812713 120.250128 
+C 68.576615 146.486226 53.83526 182.075006 53.83526 219.178452 
+C 53.83526 256.281899 68.576615 291.870679 94.812713 318.106777 
+C 121.048812 344.342875 156.637592 359.084231 193.741038 359.084231 
+z
+" clip-path="url(#p75aae78b8d)" style="fill: #b7c8dd; opacity: 0.85; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 193.741038 333.646817 
+C 224.098403 333.646817 253.216496 321.585708 274.682395 300.119809 
+C 296.148293 278.65391 308.209402 249.535817 308.209402 219.178452 
+C 308.209402 188.821087 296.148293 159.702994 274.682395 138.237096 
+C 253.216496 116.771197 224.098403 104.710088 193.741038 104.710088 
+C 163.383673 104.710088 134.26558 116.771197 112.799681 138.237096 
+C 91.333783 159.702994 79.272674 188.821087 79.272674 219.178452 
+C 79.272674 249.535817 91.333783 278.65391 112.799681 300.119809 
+C 134.26558 321.585708 163.383673 333.646817 193.741038 333.646817 
+z
+" clip-path="url(#p75aae78b8d)" style="fill: #9bb4d2; opacity: 0.85; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 193.741038 308.209402 
+C 217.352322 308.209402 239.999728 298.82854 256.695427 282.132841 
+C 273.391126 265.437142 282.771988 242.789736 282.771988 219.178452 
+C 282.771988 195.567168 273.391126 172.919763 256.695427 156.224064 
+C 239.999728 139.528365 217.352322 130.147502 193.741038 130.147502 
+C 170.129754 130.147502 147.482349 139.528365 130.78665 156.224064 
+C 114.090951 172.919763 104.710088 195.567168 104.710088 219.178452 
+C 104.710088 242.789736 114.090951 265.437142 130.78665 282.132841 
+C 147.482349 298.82854 170.129754 308.209402 193.741038 308.209402 
+z
+" clip-path="url(#p75aae78b8d)" style="fill: #7ea0c6; opacity: 0.85; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 193.741038 282.771988 
+C 210.606241 282.771988 226.782959 276.071372 238.708458 264.145873 
+C 250.633958 252.220373 257.334574 236.043655 257.334574 219.178452 
+C 257.334574 202.31325 250.633958 186.136531 238.708458 174.211032 
+C 226.782959 162.285533 210.606241 155.584917 193.741038 155.584917 
+C 176.875835 155.584917 160.699117 162.285533 148.773618 174.211032 
+C 136.848118 186.136531 130.147502 202.31325 130.147502 219.178452 
+C 130.147502 236.043655 136.848118 252.220373 148.773618 264.145873 
+C 160.699117 276.071372 176.875835 282.771988 193.741038 282.771988 
+z
+" clip-path="url(#p75aae78b8d)" style="fill: #5e89bb; opacity: 0.85; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 193.741038 257.334574 
+C 203.86016 257.334574 213.566191 253.314204 220.72149 246.158905 
+C 227.87679 239.003605 231.897159 229.297574 231.897159 219.178452 
+C 231.897159 209.059331 227.87679 199.3533 220.72149 192.198 
+C 213.566191 185.042701 203.86016 181.022331 193.741038 181.022331 
+C 183.621916 181.022331 173.915885 185.042701 166.760586 192.198 
+C 159.605286 199.3533 155.584917 209.059331 155.584917 219.178452 
+C 155.584917 229.297574 159.605286 239.003605 166.760586 246.158905 
+C 173.915885 253.314204 183.621916 257.334574 193.741038 257.334574 
+z
+" clip-path="url(#p75aae78b8d)" style="fill: #1e5c97; opacity: 0.85; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 384.970313 208.965797 
+C 407.777062 202.854747 428.265378 191.815328 441.922948 178.278845 
+C 455.580517 164.742362 461.292261 149.814008 457.800232 136.78158 
+C 454.308203 123.749152 441.897512 113.67669 423.301468 108.782537 
+C 404.705424 103.888384 381.442312 104.572125 358.635563 110.683175 
+C 335.828815 116.794225 315.340498 127.833643 301.682928 141.370126 
+C 288.025359 154.906609 282.313616 169.834963 285.805644 182.867391 
+C 289.297673 195.899819 301.708364 205.972281 320.304408 210.866435 
+C 338.900452 215.760588 362.163564 215.076846 384.970313 208.965797 
+z
+" clip-path="url(#p75aae78b8d)" style="fill: #c6692b; opacity: 0.3; stroke: #c6692b; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 357.538282 331.768839 
+C 382.517103 338.461894 407.979232 339.272394 428.316932 334.021837 
+C 448.654632 328.77128 462.20742 317.888351 465.99045 303.769887 
+C 469.773481 289.651423 463.477888 273.450136 448.490202 258.73417 
+C 433.502515 244.018204 411.046414 231.989054 386.067594 225.295999 
+C 361.088774 218.602944 335.626644 217.792444 315.288944 223.043001 
+C 294.951244 228.293558 281.398457 239.176487 277.615426 253.294951 
+C 273.832395 267.413415 280.127988 283.614702 295.115674 298.330668 
+C 310.103361 313.046634 332.559462 325.075784 357.538282 331.768839 
+z
+" clip-path="url(#p75aae78b8d)" style="fill: #2f855a; opacity: 0.3; stroke: #2f855a; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="193.741038" y="65.971686" transform="rotate(-0 193.741038 65.971686)">AI 人工智能</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="193.741038" y="95.64867" transform="rotate(-0 193.741038 95.64867)">ML 机器学习</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="193.741038" y="121.086084" transform="rotate(-0 193.741038 121.086084)">NN 神经网络</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="193.741038" y="146.523498" transform="rotate(-0 193.741038 146.523498)">DL 深度学习</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="193.741038" y="171.679975" transform="rotate(-0 193.741038 171.679975)">基础模型</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="193.741038" y="197.117389" transform="rotate(-0 193.741038 197.117389)">LLM</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #c6692b" transform="translate(380.71949 110.382664)">多模态模型</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #c6692b" transform="translate(355.526522 121.614539)">(Vision+Text+Audio)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #2f855a" transform="translate(380.71949 322.254554)">智能体系统</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #2f855a" transform="translate(354.145272 333.630804)">(Tool+Memory+Plan)</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 352.957505 152.011403 
+Q 318.809321 164.063703 286.031721 175.632268 
+" style="fill: none; stroke: #c6692b; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 290.247442 176.159233 
+L 286.031721 175.632268 
+L 288.982726 172.57587 
+" style="fill: none; stroke: #c6692b; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 352.957505 286.345502 
+Q 318.809321 274.293201 286.031721 262.724637 
+" style="fill: none; stroke: #2f855a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 288.982726 265.781035 
+L 286.031721 262.724637 
+L 290.247442 262.197671 
+" style="fill: none; stroke: #2f855a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1e5c97" x="532.906562" y="70.73971" transform="rotate(-0 532.906562 70.73971)">严格包含关系（外圈包含内圈）</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="532.906562" y="94.440309" transform="rotate(-0 532.906562 94.440309)">AI &gt; ML &gt; NN &gt; DL &gt; FM &gt; LLM</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="532.906562" y="115.826688" transform="rotate(-0 532.906562 115.826688)">("&gt;" 读作"包含")</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #c6692b" x="532.906562" y="164.010229" transform="rotate(-0 532.906562 164.010229)">正交扩展（不属于严格层级）</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="532.906562" y="186.48325" transform="rotate(-0 532.906562 186.48325)">多模态：把视觉/听觉接入 LLM</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="532.906562" y="209.496582" transform="rotate(-0 532.906562 209.496582)">智能体：把 LLM 包成感知-行动闭环</text>
+   </g>
+   <g id="text_15">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #8a94a6" transform="translate(144.629755 413.422928)">Fig 1.2 | 同心圆显示严格的概念包含层级；多模态和智能体是跨层的扩展架构，</text>
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #8a94a6" transform="translate(182.379833 423.576615)">不是 LLM 的'下一级'，而是依赖 LLM 推理能力的应用范式。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p75aae78b8d">
+   <rect x="7.2" y="7.2" width="720.726738" height="423.956905"/>
+  </clipPath>
+ </defs>
+</svg>

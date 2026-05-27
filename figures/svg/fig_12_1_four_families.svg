@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1001.88pt" height="497.88pt" viewBox="0 0 1001.88 497.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-20T03:49:12.252427</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 497.88 
+L 1001.88 497.88 
+L 1001.88 0 
+L 0 0 
+z
+" style="fill: #fafaf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 25.538914 369.119314 
+L 235.731086 369.119314 
+Q 246.311229 369.119314 246.311229 358.759029 
+L 246.311229 70.0524 
+Q 246.311229 59.692114 235.731086 59.692114 
+L 25.538914 59.692114 
+Q 14.958771 59.692114 14.958771 70.0524 
+L 14.958771 358.759029 
+Q 14.958771 369.119314 25.538914 369.119314 
+z
+" clip-path="url(#p0e4ef3ae41)" style="fill: #3f8eab; opacity: 0.92; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 272.408914 369.119314 
+L 482.601086 369.119314 
+Q 493.181229 369.119314 493.181229 358.759029 
+L 493.181229 70.0524 
+Q 493.181229 59.692114 482.601086 59.692114 
+L 272.408914 59.692114 
+Q 261.828771 59.692114 261.828771 70.0524 
+L 261.828771 358.759029 
+Q 261.828771 369.119314 272.408914 369.119314 
+z
+" clip-path="url(#p0e4ef3ae41)" style="fill: #b45309; opacity: 0.92; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 519.278914 369.119314 
+L 729.471086 369.119314 
+Q 740.051229 369.119314 740.051229 358.759029 
+L 740.051229 70.0524 
+Q 740.051229 59.692114 729.471086 59.692114 
+L 519.278914 59.692114 
+Q 508.698771 59.692114 508.698771 70.0524 
+L 508.698771 358.759029 
+Q 508.698771 369.119314 519.278914 369.119314 
+z
+" clip-path="url(#p0e4ef3ae41)" style="fill: #1e5c97; opacity: 0.92; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 766.148914 369.119314 
+L 976.341086 369.119314 
+Q 986.921229 369.119314 986.921229 358.759029 
+L 986.921229 70.0524 
+Q 986.921229 59.692114 976.341086 59.692114 
+L 766.148914 59.692114 
+Q 755.568771 59.692114 755.568771 70.0524 
+L 755.568771 358.759029 
+Q 755.568771 369.119314 766.148914 369.119314 
+z
+" clip-path="url(#p0e4ef3ae41)" style="fill: #c6692b; opacity: 0.92; stroke: #1f2933; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(118.5025 83.40131)">VAE</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(96.135 96.317967)">变分自编码器</text>
+   </g>
+   <g id="text_2">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="30.476314" y="121.479054" transform="rotate(-0 30.476314 121.479054)">架构:</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="30.476314" y="142.749843" transform="rotate(-0 30.476314 142.749843)">Encoder → z → Decoder</text>
+   </g>
+   <g id="text_4">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="30.476314" y="166.373626" transform="rotate(-0 30.476314 166.373626)">目标:</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="30.476314" y="187.908789" transform="rotate(-0 30.476314 187.908789)">ELBO = -log p(x|z) + KL(q‖p)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="30.476314" y="211.268197" transform="rotate(-0 30.476314 211.268197)">质量:</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="30.476314" y="232.827111" transform="rotate(-0 30.476314 232.827111)">样本糊 (mode covering)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="30.476314" y="256.162769" transform="rotate(-0 30.476314 256.162769)">速度:</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="30.476314" y="277.433557" transform="rotate(-0 30.476314 277.433557)">快 1 步</text>
+   </g>
+   <g id="text_10">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="30.476314" y="301.05734" transform="rotate(-0 30.476314 301.05734)">似然:</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="30.476314" y="322.328129" transform="rotate(-0 30.476314 322.328129)">近似</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(364.405781 83.40131)">GAN</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(343.005 96.317967)">对抗生成网络</text>
+   </g>
+   <g id="text_13">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="277.346314" y="121.479054" transform="rotate(-0 277.346314 121.479054)">架构:</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="277.346314" y="142.749843" transform="rotate(-0 277.346314 142.749843)">G ↔ D minimax</text>
+   </g>
+   <g id="text_15">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="277.346314" y="166.373626" transform="rotate(-0 277.346314 166.373626)">目标:</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="277.346314" y="188.000664" transform="rotate(-0 277.346314 188.000664)">V(G, D) = E[log D(x)] + E[log(1−D(G(z)))]</text>
+   </g>
+   <g id="text_17">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="277.346314" y="211.268197" transform="rotate(-0 277.346314 211.268197)">质量:</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="277.346314" y="232.847111" transform="rotate(-0 277.346314 232.847111)">样本锐 (但 mode collapse)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="277.346314" y="256.162769" transform="rotate(-0 277.346314 256.162769)">速度:</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="277.346314" y="277.433557" transform="rotate(-0 277.346314 277.433557)">快 1 步</text>
+   </g>
+   <g id="text_21">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="277.346314" y="301.05734" transform="rotate(-0 277.346314 301.05734)">似然:</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="277.346314" y="322.328129" transform="rotate(-0 277.346314 322.328129)">无</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(591.025898 83.37256)">Normalizing</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(611.557891 96.346717)">Flow</text>
+   </g>
+   <g id="text_24">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="524.216314" y="121.479054" transform="rotate(-0 524.216314 121.479054)">架构:</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="524.216314" y="142.749843" transform="rotate(-0 524.216314 142.749843)">x ↔ z 可逆变换链</text>
+   </g>
+   <g id="text_26">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="524.216314" y="166.373626" transform="rotate(-0 524.216314 166.373626)">目标:</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="524.216314" y="187.672539" transform="rotate(-0 524.216314 187.672539)">log p(x) = log p(z) + log|det J|</text>
+   </g>
+   <g id="text_28">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="524.216314" y="211.268197" transform="rotate(-0 524.216314 211.268197)">质量:</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="524.216314" y="232.538986" transform="rotate(-0 524.216314 232.538986)">中等</text>
+   </g>
+   <g id="text_30">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="524.216314" y="256.162769" transform="rotate(-0 524.216314 256.162769)">速度:</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="524.216314" y="277.521682" transform="rotate(-0 524.216314 277.521682)">慢 (逐层)</text>
+   </g>
+   <g id="text_32">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="524.216314" y="301.05734" transform="rotate(-0 524.216314 301.05734)">似然:</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="524.216314" y="322.328129" transform="rotate(-0 524.216314 322.328129)">精确</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(845.565859 83.40131)">Diffusion</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(848.245 96.317967)">扩散模型</text>
+   </g>
+   <g id="text_35">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="771.086314" y="121.479054" transform="rotate(-0 771.086314 121.479054)">架构:</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="771.086314" y="142.749843" transform="rotate(-0 771.086314 142.749843)">正向加噪 → 反向去噪</text>
+   </g>
+   <g id="text_37">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="771.086314" y="166.373626" transform="rotate(-0 771.086314 166.373626)">目标:</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="771.086314" y="187.704414" transform="rotate(-0 771.086314 187.704414)">ELBO = ε prediction loss</text>
+   </g>
+   <g id="text_39">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="771.086314" y="211.268197" transform="rotate(-0 771.086314 211.268197)">质量:</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="771.086314" y="232.618986" transform="rotate(-0 771.086314 232.618986)">顶级 (SOTA)</text>
+   </g>
+   <g id="text_41">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="771.086314" y="256.162769" transform="rotate(-0 771.086314 256.162769)">速度:</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="771.086314" y="277.433557" transform="rotate(-0 771.086314 277.433557)">慢 1000 步 → 蒸馏到 1 步</text>
+   </g>
+   <g id="text_43">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="771.086314" y="301.05734" transform="rotate(-0 771.086314 301.05734)">似然:</text>
+   </g>
+   <g id="text_44">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffffff" x="771.086314" y="322.328129" transform="rotate(-0 771.086314 322.328129)">近似</text>
+   </g>
+   <g id="text_45">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="42.467143" y="25.411821" transform="rotate(-0 42.467143 25.411821)">Fig 12.1 | 四大类生成模型：架构、损失、质量、速度的权衡</text>
+   </g>
+   <g id="text_46">
+    <text style="font-style: italic; font-size: 9px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a94a6" x="42.467143" y="43.306152" transform="rotate(-0 42.467143 43.306152)">三选二定律：样本质量、训练稳定、采样速度，无法同时最优。Diffusion 通过蒸馏 (Fig 12.6) 试图突破。</text>
+   </g>
+   <g id="text_47">
+    <g id="patch_6">
+     <path d="M 284.641617 449.333874 
+L 717.238383 449.333874 
+Q 720.958383 449.333874 720.958383 445.613874 
+L 720.958383 425.236412 
+Q 720.958383 421.516412 717.238383 421.516412 
+L 284.641617 421.516412 
+Q 280.921617 421.516412 280.921617 425.236412 
+L 280.921617 445.613874 
+Q 280.921617 449.333874 284.641617 449.333874 
+z
+" style="fill: #e6f4ea; stroke: #2f855a; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9.3px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(284.641617 433.001912)">▎选型指南：（1）需要精确似然 (异常检测) → Flow；（2）实时生成 (游戏) → GAN/蒸馏 Diffusion；</text>
+    <text style="font-size: 9.3px; font-family: 'Hiragino Sans GB', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #1f2933" transform="translate(345.184617 443.716093)">（3）高质量图/视频/分子 → Diffusion；（4）压缩 + 表征学习 → VAE。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0e4ef3ae41">
+   <rect x="7.2" y="7.2" width="987.48" height="483.48"/>
+  </clipPath>
+ </defs>
+</svg>
